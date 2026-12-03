@@ -51,13 +51,13 @@ CAT = {'04/12': 'Reforma Tributária', '05/12': 'Reforma Tributária', '06/12': 
        '31/12': 'Ano Novo', '01/01': '2027', '02/01': 'ICMS', '03/01': 'Rotina fiscal',
        '04/01': 'Reunião fiscal'}
 HOLIDAY = {'24/12', '25/12', '31/12', '01/01'}
-COVER_HL = {'04/12': 'por onde começar', '07/12': 'Confira a operação', '08/12': 'A data do fornecimento',
-            '11/12': 'Diferimento do ICMS no agro', '12/12': 'Dois preços.', '14/12': 'continuar funcionando',
-            '16/12': 'você consegue provar', '21/12': 'contrato conversar com a nota',
+COVER_HL = {'04/12': 'por onde começar', '07/12': 'Confira a operação', '08/12': 'fornecimento',
+            '11/12': 'Diferimento', '12/12': 'Dois preços.', '14/12': 'funcionando',
+            '16/12': 'provar', '21/12': 'conversar',
             '23/12': 'vale uma conversa', '27/12': 'por saca', '28/12': 'com a Reforma',
             '02/01': 'copiar uma nota'}
-REEL_HL = {'10/12': 'perguntas diferentes.', '18/12': 'Releia o combinado.', '22/12': 'Margem em reais',
-           '29/12': 'uma mudança por vez.', '04/01': 'leve um pedido inteiro.'}
+REEL_HL = {'10/12': 'diferentes.', '18/12': 'Releia o combinado.', '22/12': 'Margem em reais',
+           '29/12': 'uma mudança', '04/01': 'pedido inteiro.'}
 ITAL = {'06/12': 'errado', '15/12': 'conhece', '19/12': 'margem', '24/12': 'perto',
         '25/12': 'lembrar', '31/12': 'pensadas'}
 EMPH = {
@@ -178,28 +178,33 @@ EX_PREFIX = re.compile(r'^(Exemplo ilustrativo|Exemplo|Por exemplo): ?')
 
 
 # ---------------------------------------------------------------- html pieces
-def page(w, h, bg, inner, title):
+def page(w, h, bg, inner, title, bgimg):
     return f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>{esc(title)}</title>
 <link rel="stylesheet" href="../_assets/fonts.css"><link rel="stylesheet" href="../_assets/mayra.css">
-</head><body><div class="cv {bg}" style="width:{w}px;height:{h}px" data-layer="fundo">
+</head><body><div class="cv {bg}" style="width:{w}px;height:{h}px">
+<img class="bg" data-layer="fundo" src="../_assets/{bgimg}" alt="">
 {inner}
 </div></body></html>'''
 
 
 def logo(bg, fmt):
-    f = 'Mayra_Souza_horizontal_fundo_petroleo.png' if bg == 'pet' else 'Mayra_Souza_horizontal_fundo_marfim.png'
+    f = 'Mayra_Souza_horizontal_reversa_transparente.png' if bg == 'pet' else 'Mayra_Souza_horizontal_fundo_marfim.png'
     cy = 1215 if fmt == 'feed' else 1530
     return f'<img class="logo" data-layer="marca" src="../_assets/{f}" style="top:{cy - 45}px" alt="Mayra Souza · Especialista em ICMS">'
 
 
-def topbar(cat, counter=None, top=140):
-    c = f'<span data-layer="contador">{counter}</span>' if counter else ''
-    return f'<div class="top" data-layer="categoria" style="top:{top}px"><span>{esc(cat)}</span>{c}</div>'
+def topbar(right, top=110, handle=True):
+    left = f'<span class="h">{HANDLE}</span>' if handle else '<span></span>'
+    return f'<div class="top" data-layer="topo" style="top:{top}px">{left}<span class="r">{esc(right)}</span></div>'
+
+
+def topbar_n(counter, top=110):
+    return f'<div class="top" data-layer="topo" style="top:{top}px"><span class="h">{HANDLE}</span><span class="n">{counter}</span></div>'
 
 
 def body_blocks(sents, date, cls='b'):
-    # no máximo UMA faixa de destaque por peça; os demais blocos recebem negrito
+    # no máximo UMA faixa de destaque por peça; os demais blocos recebem negrito sublinhado
     out = []
     for b in blocks(sents):
         h = emph(b, date, cls)
@@ -209,57 +214,88 @@ def body_blocks(sents, date, cls='b'):
     return ''.join(out)
 
 
-def content(inner, fmt, top=None, bottom=None, just='center', extra=''):
+def content(inner, fmt, top=None, bottom=None, just='center', extra='', cls=''):
     if fmt == 'feed':
-        top = top or 230; bottom = bottom or 1350 - 1125
+        top = top or 200; bottom = bottom or 1350 - 1130
     else:
-        top = top or 360; bottom = bottom or 1920 - 1450
-    return f'<div class="content" data-layer="conteudo" style="top:{top}px;bottom:{bottom}px;justify-content:{just};{extra}">{inner}</div>'
+        top = top or 340; bottom = bottom or 1920 - 1450
+        cls += ' st'
+    return (f'<div class="content {cls}" data-layer="conteudo" '
+            f'style="top:{top}px;bottom:{bottom}px;justify-content:{just};{extra}">{inner}</div>')
+
+
+def spaced(t, sm=False):
+    return f'<div class="spaced{" sm" if sm else ""}" data-layer="selo">{esc(t)}</div>'
+
+
+ARROW = '<div class="arrow" data-layer="seta">→|</div>'
+ROT = {}
+
+
+def rot(key, opts):
+    ROT[key] = ROT.get(key, -1) + 1
+    return opts[ROT[key] % len(opts)]
+
+
+def first_word_italic(t):
+    m = re.match(r'^(\S{1,3} \S+|\S+)(.*)$', t) if len(t.split()[0]) <= 3 else re.match(r'^(\S+)(.*)$', t)
+    return f'<em>{esc(m.group(1))}</em>{esc(m.group(2))}'
 
 
 # ---- feed carousel
 def car_cover(d, t, n):
     date = d['date']
-    inner = topbar(CAT[date], f'01/{n:02d}')
-    inner += content('<div class="rule"></div>' + f'<h1 class="cover" data-layer="titulo">{hl(t, COVER_HL.get(date), "band")}</h1>', 'feed')
-    return 'pet', inner
+    inner = topbar('Especialista em ICMS')
+    c = (f'<h1 class="cover" data-layer="titulo">{hl(t, COVER_HL.get(date), "band")}</h1>'
+         + spaced(CAT[date]) + ARROW)
+    inner += content(c, 'feed', cls='center')
+    return 'pet', inner, rot('seda_feed', ['bg_seda_feed_a.png', 'bg_seda_feed_b.png'])
 
 
 def car_mid(d, t, i, n, bg, layout):
     date = d['date']
-    label = CAT[date]
     m = EX_PREFIX.match(t)
     is_ex = bool(m) or t.startswith('Imagine')
     if m:
         t = t[m.end():]
         t = t[0].upper() + t[1:]
-    if is_ex:
-        label = 'Exemplo ilustrativo'
     title, rest = split_title(t)
-    cls = 'band' if (is_ex and bg == 'mar') else 'b'
-    inner = topbar(label, f'{i:02d}/{n:02d}')
-    if layout == 'conn' and title and rest:
-        c = (f'<h2 data-layer="titulo">{esc(title)}</h2>'
-             '<div class="conn" data-layer="conector"><i></i><b></b><i></i></div>'
-             f'<div class="box" data-layer="caixa">{body_blocks(rest, date, cls)}</div>')
+    inner = topbar_n(f'{i:02d}/{n:02d}')
+    if layout == 'list':  # petróleo, IMG_5111
+        c = spaced('Exemplo ilustrativo' if is_ex else CAT[date], sm=True)
+        c += (f'<h2 class="mute" data-layer="titulo">{esc(title)}</h2>' if title else '') + body_blocks(rest, date) + ARROW
         inner += content(c, 'feed')
-    elif layout == 'panel':
-        c = '<div class="panel" data-layer="painel"><div class="plabel">Na prática</div>'
-        if title:
-            c += f'<h3 data-layer="titulo">{esc(title)}</h3>'
-        c += body_blocks(rest, date, 'b') + '</div>'
-        inner += content(c, 'feed', extra='left:130px;width:820px')
-    else:
-        c = (f'<h2 data-layer="titulo">{esc(title)}</h2>' if title else '') + body_blocks(rest, date, cls)
+        return 'pet', inner, 'bg_petroleo_feed.png'
+    if layout == 'example':  # marfim com faixa
+        c = spaced('Exemplo ilustrativo' if is_ex else CAT[date], sm=True)
+        c += (f'<h2 data-layer="titulo">{esc(title)}</h2>' if title else '') + body_blocks(rest, date, 'band' if is_ex else 'b') + ARROW
         inner += content(c, 'feed')
-    return bg, inner
+        return 'mar', inner, 'bg_marfim_feed_a.png'
+    if layout == 'conn':  # marfim, bloco escuro ligado a caixa (IMG_5113)
+        if not title:
+            title, rest = rest[0], rest[1:]
+        c = (spaced('Exemplo ilustrativo', sm=True) if is_ex else '')
+        c += f'<div class="dark" data-layer="bloco-escuro"><h2 data-layer="titulo">{esc(title)}</h2></div>'
+        if rest:
+            c += ('<div class="conn" data-layer="conector"><i></i><b></b><i></i></div>'
+                  f'<div class="box" data-layer="caixa">{body_blocks(rest, date)}</div>')
+        inner += content(c, 'feed')
+        return 'mar', inner, 'bg_marfim_feed_b.png'
+    # panel (IMG_5112)
+    c = '<div class="panel" data-layer="painel"><div class="plabel">Na prática</div>'
+    if title:
+        c += f'<h3 data-layer="titulo">{esc(title)}</h3>'
+    c += body_blocks(rest, date) + '</div>'
+    inner += content(c, 'feed', extra='left:130px;width:820px')
+    return 'pet', inner, rot('seda_feed', ['bg_seda_feed_a.png', 'bg_seda_feed_b.png'])
 
 
 def car_cta(d, t, n):
-    inner = topbar(CAT[d['date']], f'{n:02d}/{n:02d}')
-    c = f'<div class="rule c"></div><h2 class="cta" data-layer="cta">{esc(t)}</h2><div class="handle" data-layer="perfil">{HANDLE}</div>'
-    inner += content(c, 'feed', extra='align-items:center;text-align:center')
-    return 'pet', inner
+    inner = topbar_n(f'{n:02d}/{n:02d}')
+    c = (f'<h2 class="ed" data-layer="cta">{first_word_italic(t)}</h2><div class="vline" data-layer="filete"></div>'
+         f'<div class="handle" data-layer="perfil">{HANDLE}</div>')
+    inner += content(c, 'feed', cls='center')
+    return 'pet', inner, 'bg_petroleo_feed.png'
 
 
 def card_unico(d, title, sub):
@@ -267,55 +303,60 @@ def card_unico(d, title, sub):
     bg = 'mar' if date in HOLIDAY else 'pet'
     w = ITAL.get(date)
     t = esc(title)
-    sub = sub.replace('Mayra Souza', 'Mayra\u00a0Souza')
+    sub = sub.replace('Mayra Souza', 'Mayra Souza')
     if w:
         t = re.sub(r'\b' + re.escape(w) + r'\b', f'<em>{w}</em>', t, count=1)
     inner = topbar(CAT[date])
-    c = (f'<h1 class="edit" data-layer="titulo">{t}</h1><div class="vline" data-layer="filete"></div>'
-         f'<p class="sub" data-layer="complemento">{esc(sub)}</p>')
-    inner += content(c, 'feed', extra='align-items:center;text-align:center')
-    return bg, inner
+    c = (f'<h1 class="ed" data-layer="titulo">{t}</h1><div class="vline" data-layer="filete"></div>'
+         f'<p class="sub" data-layer="complemento">{emph(sub, date)}</p>')
+    inner += content(c, 'feed', cls='center')
+    img = 'bg_marfim_feed_b.png' if bg == 'mar' else rot('seda_feed', ['bg_seda_feed_a.png', 'bg_seda_feed_b.png'])
+    return bg, inner, img
 
 
 # ---- stories / reel
 def story_q(d, t):
     date = d['date']
-    cls = 'edit st' if date in HOLIDAY else 'cover st'
-    inner = topbar(CAT[date], top=250)
-    inner += content(f'<div class="rule"></div><h1 class="{cls}" data-layer="pergunta">{esc(t)}</h1>', 'story')
-    return 'pet', inner
+    inner = topbar('Especialista em ICMS', top=250)
+    if date in HOLIDAY:
+        c = f'<h1 class="ed st" data-layer="pergunta">{first_word_italic(t)}</h1>' + spaced(CAT[date])
+    else:
+        c = f'<h1 class="cover" data-layer="pergunta">{esc(t)}</h1>' + spaced(CAT[date])
+    inner += content(c, 'story', cls='center')
+    return 'pet', inner, rot('seda_story', ['bg_seda_story_a.png', 'bg_seda_story_b.png'])
 
 
 def story_txt(d, t):
     date = d['date']
     title, rest = split_title(t)
-    inner = topbar(CAT[date], top=250)
-    c = (f'<h2 data-layer="titulo">{esc(title)}</h2>' if title else '') + body_blocks(rest, date)
+    inner = topbar('Especialista em ICMS', top=250)
+    c = spaced(CAT[date], sm=True)
+    c += (f'<h2 data-layer="titulo">{esc(title)}</h2>' if title else '') + body_blocks(rest, date)
     inner += content(c, 'story')
-    return 'mar', inner
+    return 'mar', inner, rot('mar_story', ['bg_marfim_story_a.png', 'bg_marfim_story_b.png'])
 
 
 def story_cta(d, t, sticker):
     date = d['date']
-    inner = topbar(CAT[date], top=250)
+    inner = topbar('Especialista em ICMS', top=250)
     if sticker:
-        c = f'<div class="rule"></div><h2 class="cta2" data-layer="texto">{esc(t)}</h2>'
-        inner += content(c, 'story', just='flex-start', top=360)
-        # área reservada (invisível) para o sticker
-        ytop = 900 if sticker[0] == 'caixinha' else 980
+        c = f'<h2 class="ed" data-layer="texto">{first_word_italic(t)}</h2><div class="vline" data-layer="filete"></div>'
+        ytop = 960 if sticker[0] == 'caixinha' else 1040
+        inner += content(c, 'story', just='flex-start', top=380, bottom=1920 - ytop + 30, cls='center')
         inner += f'<div class="sticker-area" data-layer="area-sticker ({sticker[0]})" style="top:{ytop}px"></div>'
     else:
-        c = f'<div class="rule c"></div><h2 class="cta" data-layer="cta">{esc(t)}</h2><div class="handle" data-layer="perfil">{HANDLE}</div>'
-        inner += content(c, 'story', extra='align-items:center;text-align:center')
-    return 'pet', inner
+        c = (f'<h2 class="ed" data-layer="cta">{first_word_italic(t)}</h2><div class="vline" data-layer="filete"></div>'
+             f'<div class="handle" data-layer="perfil">{HANDLE}</div>')
+        inner += content(c, 'story', cls='center')
+    return 'pet', inner, 'bg_petroleo_story.png'
 
 
 def reel_capa(d, t):
     date = d['date']
-    inner = topbar(CAT[date], top=400)
-    c = f'<div class="rule"></div><h1 class="cover" data-layer="titulo">{hl(t, REEL_HL.get(date), "band")}</h1>'
-    inner += content(c, 'story', top=480, bottom=1920 - 1420)
-    return 'mar', inner
+    inner = topbar('Especialista em ICMS', top=300)
+    c = (f'<h1 class="cover" data-layer="titulo">{hl(t, REEL_HL.get(date), "band")}</h1>' + spaced(CAT[date]))
+    inner += content(c, 'story', top=400, bottom=1920 - 1440, cls='center')
+    return 'pet', inner, rot('seda_story', ['bg_seda_story_a.png', 'bg_seda_story_b.png'])
 
 
 # ---------------------------------------------------------------- build
@@ -329,6 +370,9 @@ for f in os.listdir(os.path.join(SCR, 'logos')):
     if not f.startswith('_'):
         shutil.copy(os.path.join(SCR, 'logos', f), assets)
 shutil.copy(os.path.join(BUILD, 'mayra.css'), assets)
+for f in os.listdir(os.path.join(SCR, 'tex')):
+    if f.startswith('bg_'):
+        shutil.copy(os.path.join(SCR, 'tex', f), assets)
 
 manifest = []
 summary = []
@@ -351,7 +395,7 @@ for d in days:
         cards = numbered(S['Texto dos cards'])
         n = len(cards)
         pieces.append(('FEED_01', 1080, 1350, *car_cover(d, cards[0], n)))
-        lay = {2: ('pet', 'list'), 3: ('mar', 'list'), 4: ('mar', 'conn'), 5: ('pet', 'panel')}
+        lay = {2: ('pet', 'list'), 3: ('mar', 'example'), 4: ('mar', 'conn'), 5: ('pet', 'panel')}
         for i in range(2, n):
             bg, layout = lay.get(i, ('pet', 'list'))
             pieces.append((f'FEED_{i:02d}', 1080, 1350, *car_mid(d, cards[i - 1], i, n, bg, layout)))
@@ -381,10 +425,10 @@ for d in days:
     pieces.append(('STORY_02', 1080, 1920, *story_txt(d, clean[1])))
     pieces.append(('STORY_03', 1080, 1920, *story_cta(d, clean[2], sticker)))
 
-    for name, w, h, bg, inner in pieces:
+    for name, w, h, bg, inner, bgimg in pieces:
         inner += logo(bg, 'feed' if h == 1350 else 'story')
         hp = os.path.join(pd, name + '.html')
-        open(hp, 'w', encoding='utf-8').write(page(w, h, bg, inner, f'{date} {name}'))
+        open(hp, 'w', encoding='utf-8').write(page(w, h, bg, inner, f'{date} {name}', bgimg))
         manifest.append({'html': hp, 'png': os.path.join(od, name + '.png'), 'w': w, 'h': h})
 
     # ---------------- LEGENDA.txt
