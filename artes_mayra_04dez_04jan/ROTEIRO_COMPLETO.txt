@@ -1,0 +1,1471 @@
+MAYRA SOUZA · ROTEIRO COMPLETO · 04/12/2026 a 04/01/2027
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 04/12/2026 · Carrossel + Stories
+Tema: Reforma Tributária
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Se alguém te perguntar por onde começar, leve um pedido para a mesa.
+
+O pedido mostra o que foi combinado. A nota registra a operação. O financeiro mostra quando e quanto entrou. Coloque os três lado a lado. Saia da reunião com uma tarefa para cada área: revisar cadastro, testar o emissor e conferir como o recebimento aparece no caixa.
+
+Salve e escolha dois pedidos para testar.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Seu fiscal usa o mesmo exemplo que o comercial?
+  Chamada de apoio: Se alguém te perguntar por onde começar, leve um pedido para a mesa.
+
+STORY_02.png
+  Tela: Pegue uma venda que acontece toda semana. Separe o pedido, a nota e o comprovante de recebimento.
+  Chamada de apoio: O pedido mostra o que foi combinado. A nota registra a operação. O financeiro mostra quando e quanto entrou. Coloque os três lado a lado.
+
+STORY_03.png
+  Tela: Salve e escolha dois pedidos para testar.
+  Chamada de apoio: Salve e escolha dois pedidos para testar.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- EC 132/2023 · transição do consumo: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 05/12/2026 · Stories
+Tema: Reforma Tributária
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+A primeira pergunta é mais simples do que parece.
+
+NF-e de mercadoria e NFS-e de serviço têm modelos próprios. Anote os documentos que sua empresa usa. Peça ao fornecedor do sistema o resultado do teste e a versão do emissor usada.
+
+Abra o cronograma oficial.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Qual nota sua empresa emite?
+  Chamada de apoio: A primeira pergunta é mais simples do que parece.
+
+STORY_02.png
+  Tela: NF-e de mercadoria e NFS-e de serviço têm modelos próprios. Anote os documentos que sua empresa usa. No cronograma oficial, procure o modelo e a situação da sua empresa antes de marcar a data no calendário.
+  Chamada de apoio: No cronograma oficial, procure o modelo e a situação da sua empresa antes de marcar a data no calendário.
+
+STORY_03.png
+  Tela: Peça ao fornecedor do sistema o resultado do teste e a versão do emissor usada.
+  Chamada de apoio: Mercadoria, serviço ou os dois?
+  Sticker: Caixinha de perguntas · "Mercadoria, serviço ou os dois?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Mercadoria, serviço ou os dois?"
+
+Fontes para conferência:
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 06/12/2026 · Card único + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+A mesma venda pode mudar bastante quando uma condição sai da planilha e vai para o pedido.
+
+Exemplo: uma venda de R$ 100 com R$ 75 de custos e despesas variáveis deixa R$ 25 de margem de contribuição. Mostre ao vendedor a margem em reais antes e depois do desconto.
+
+Envie para quem aprova preços.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Quanto sobra quando você dá desconto?
+  Chamada de apoio: A mesma venda pode mudar bastante quando uma condição sai da planilha e vai para o pedido.
+
+STORY_02.png
+  Tela: Confira o custo, as despesas variáveis e as condições do pedido antes de liberar o desconto.
+  Chamada de apoio: Se você tirar R$ 10 do preço e esses gastos ficarem iguais, sobram R$ 15. A margem de contribuição cai 40% em reais.
+
+STORY_03.png
+  Tela: Envie para quem aprova preços.
+  Chamada de apoio: Envie para quem aprova preços.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 07/12/2026 · Carrossel + Stories
+Tema: ICMS no agro
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Antes de emitir, vale perguntar o que mudou de uma operação para a outra.
+
+Imagine que a mesma fazenda venda um lote para um comprador do estado e outro para fora. Organize os pedidos em duas linhas na planilha. Antes de replicar a nota anterior, confirme com o fiscal a regra vigente para aquela venda e os documentos exigidos.
+
+Salve para o próximo faturamento.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Você tem uma venda interna e outra interestadual para comparar?
+  Chamada de apoio: Antes de emitir, vale perguntar o que mudou de uma operação para a outra.
+
+STORY_02.png
+  Tela: A descrição “soja” identifica o produto. A origem, o destino e a operação completam a análise do ICMS.
+  Chamada de apoio: Imagine que a mesma fazenda venda um lote para um comprador do estado e outro para fora. Organize os pedidos em duas linhas na planilha.
+
+STORY_03.png
+  Tela: Salve para o próximo faturamento.
+  Chamada de apoio: Salve para o próximo faturamento.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 08/12/2026 · Carrossel + Stories
+Tema: Reforma Tributária
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Parcelar a entrega muda a pergunta que o financeiro precisa fazer.
+
+Exemplo: um pedido tem duas entregas. A primeira acontece dentro do prazo. A segunda fica para depois. Separe o valor do sinal que corresponde a cada entrega. Junte financeiro e faturamento para testar como o sistema liga o sinal, as entregas e os documentos. Confirme o enquadramento antes de aplicar a regra.
+
+Envie para quem registra adiantamentos.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Seu sistema sabe a qual entrega pertence o sinal?
+  Chamada de apoio: Parcelar a entrega muda a pergunta que o financeiro precisa fazer.
+
+STORY_02.png
+  Tela: O Decreto 13.194/2026 prevê dispensa do documento relativo à parcela antecipada quando o fornecimento ocorre em até cinco dias do pagamento e os demais requisitos são cumpridos.
+  Chamada de apoio: Exemplo: um pedido tem duas entregas. A primeira acontece dentro do prazo. A segunda fica para depois. Separe o valor do sinal que corresponde a cada entrega.
+
+STORY_03.png
+  Tela: Consulte a fonte oficial desta pauta.
+  Chamada de apoio: Envie para quem registra adiantamentos.
+  Sticker: Link · https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Link em STORY_03 · https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+
+Fontes para conferência:
+- Decreto 13.194/2026 · tratamento do pagamento antecipado e fornecimento em cinco dias: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 09/12/2026 · Stories
+Tema: Reforma Tributária
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+O sinal entrou no banco. Agora falta ligar o dinheiro ao combinado.
+
+Quando o cliente paga antes de receber, quem identifica o pedido a que o dinheiro pertence? Combine como o financeiro avisa ao faturamento se a entrega for remarcada.
+
+Anote quem revisa esse registro.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Uma pergunta para o financeiro
+  Chamada de apoio: O sinal entrou no banco. Agora falta ligar o dinheiro ao combinado.
+
+STORY_02.png
+  Tela: Quando o cliente paga antes de receber, quem identifica o pedido a que o dinheiro pertence? Se houver duas entregas, anote o que cabe a cada uma. Com os valores separados, fica mais fácil conferir o documento aplicável.
+  Chamada de apoio: Se houver duas entregas, anote o que cabe a cada uma. Com os valores separados, fica mais fácil conferir o documento aplicável.
+
+STORY_03.png
+  Tela: Combine como o financeiro avisa ao faturamento se a entrega for remarcada.
+  Chamada de apoio: Já recebeu sinal sem pedido vinculado?
+  Sticker: Caixinha de perguntas · "Já recebeu sinal sem pedido vinculado?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Já recebeu sinal sem pedido vinculado?"
+
+Fontes para conferência:
+- Decreto 13.194/2026 · tratamento do pagamento antecipado e fornecimento em cinco dias: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 10/12/2026 · Reel + Stories
+Tema: IBS e CBS
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+Uma coisa é o cadastro. Outra é entender como o produtor entra nas regras de IBS e CBS.
+
+Depois olho para a receita, a situação do produtor e a eventual opção pelo regime regular. A Lei Complementar 214 trata dessas condições. Traga o cadastro e o histórico de receita para a conversa. Assim a equipe consegue identificar o que cabe ao seu caso.
+
+Salve para discutir com a contabilidade.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Sua dúvida é sobre cadastro ou enquadramento?
+  Chamada de apoio: Uma coisa é o cadastro. Outra é entender como o produtor entra nas regras de IBS e CBS.
+
+STORY_02.png
+  Tela: Quando chega uma dúvida sobre CNPJ de produtor rural, eu começo separando cadastro e enquadramento tributário.
+  Chamada de apoio: Por exemplo: um comprador pode pedir um dado cadastral, enquanto a análise do produtor exige conferir a receita e o enquadramento. São duas conversas que precisam de documentos diferentes.
+
+STORY_03.png
+  Tela: Salve para discutir com a contabilidade.
+  Chamada de apoio: Salve para discutir com a contabilidade.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- LC 214/2025 · IBS, CBS e produtor rural: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+MAYRA SOUZA · ROTEIRO DO REEL · 10/12
+
+CAPA (REEL_CAPA.png)
+CNPJ rural e enquadramento no IBS e na CBS são perguntas diferentes.
+
+FALA PARA GRAVAR
+
+[1] Quando chega uma dúvida sobre CNPJ de produtor rural, eu começo separando cadastro e enquadramento tributário.
+
+[2] Depois olho para a receita, a situação do produtor e a eventual opção pelo regime regular. A Lei Complementar 214 trata dessas condições.
+
+[3] Por exemplo: um comprador pode pedir um dado cadastral, enquanto a análise do produtor exige conferir a receita e o enquadramento. São duas conversas que precisam de documentos diferentes.
+
+[4] Traga o cadastro e o histórico de receita para a conversa. Assim a equipe consegue identificar o que cabe ao seu caso.
+
+Legenda do Reel: ver LEGENDA.txt nesta pasta.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 11/12/2026 · Carrossel + Stories
+Tema: ICMS no agro
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+O fato de a nota anterior ter saído de um jeito não resolve a próxima venda.
+
+Imagine uma venda de milho. A pergunta começa pelo estado, pelo produto e pela operação específica que será documentada. Guarde com o pedido o fundamento e a orientação usada na emissão. Em Mato Grosso, procure o RICMS e a orientação atual da Sefaz para a operação.
+
+Salve para a próxima operação rural.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Qual regra sustenta a nota que sua equipe usa?
+  Chamada de apoio: O fato de a nota anterior ter saído de um jeito não resolve a próxima venda.
+
+STORY_02.png
+  Tela: Diferimento é o adiamento do lançamento ou recolhimento para uma etapa prevista na regra aplicável.
+  Chamada de apoio: Imagine uma venda de milho. A pergunta começa pelo estado, pelo produto e pela operação específica que será documentada.
+
+STORY_03.png
+  Tela: Salve para a próxima operação rural.
+  Chamada de apoio: Salve para a próxima operação rural.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- SEFAZ-MT · consulta sobre operações diferidas · referência contextual: https://app1.sefaz.mt.gov.br/sistema/legislacao/respostaconsulta.nsf/e5bc6d6faccd1b0784257c8b0052cf2a/1a730b75abe0eaf9842582340071f2ee
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 12/12/2026 · Carrossel + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+O faturamento mostra quanto você vendeu. Para decidir quanto cobrar, olhe quanto sobra.
+
+Exemplo ilustrativo: preço de R$ 200, custo de R$ 130 e despesas variáveis de R$ 30. Sobram R$ 40 de contribuição. Antes de decidir o preço, marque quais custos mudam por canal e quais tributos a contabilidade precisa validar.
+
+Compare duas vendas esta semana.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Você calcula margem por canal?
+  Chamada de apoio: O faturamento mostra quanto você vendeu. Para decidir quanto cobrar, olhe quanto sobra.
+
+STORY_02.png
+  Tela: A margem por venda muda com o canal, o frete, o desconto e outras despesas ligadas à operação.
+  Chamada de apoio: Exemplo ilustrativo: preço de R$ 200, custo de R$ 130 e despesas variáveis de R$ 30. Sobram R$ 40 de contribuição.
+
+STORY_03.png
+  Tela: Compare duas vendas esta semana.
+  Chamada de apoio: Compare duas vendas esta semana.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 13/12/2026 · Stories
+Tema: Precificação
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Um frete assumido no fechamento pode mudar a margem de um pedido inteiro.
+
+Anote quem contrata o transporte e quem paga a conta em cada canal. Compare uma entrega perto e outra longe. Veja quanto sobra em cada pedido.
+
+Leve um pedido com frete à reunião.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O frete entrou na conta do preço?
+  Chamada de apoio: Um frete assumido no fechamento pode mudar a margem de um pedido inteiro.
+
+STORY_02.png
+  Tela: Anote quem contrata o transporte e quem paga a conta em cada canal. Separe o custo comercial do frete da análise fiscal da operação. Peça à equipe que confira o tratamento nos documentos.
+  Chamada de apoio: Separe o custo comercial do frete da análise fiscal da operação. Peça à equipe que confira o tratamento nos documentos.
+
+STORY_03.png
+  Tela: Compare uma entrega perto e outra longe. Veja quanto sobra em cada pedido.
+  Chamada de apoio: A empresa oferece frete por conta própria?
+  Sticker: Caixinha de perguntas · "A empresa oferece frete por conta própria?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "A empresa oferece frete por conta própria?"
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 14/12/2026 · Carrossel + Stories
+Tema: Reforma Tributária
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+O ano virou e a rotina fiscal continua. Separe o que segue rodando do que entrou no calendário da Reforma.
+
+A equipe segue conferindo ICMS nas operações atuais enquanto prepara o cadastro, os documentos e os testes ligados ao IBS e à CBS. Use uma venda real para conferir as duas listas no mesmo sistema. Anote o que já funciona e o que exige teste.
+
+Salve para a reunião de transição.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Sua equipe sabe o que continua em 2027?
+  Chamada de apoio: O ano virou e a rotina fiscal continua. Separe o que segue rodando do que entrou no calendário da Reforma.
+
+STORY_02.png
+  Tela: A transição foi desenhada em fases. O ICMS permanece em 2027. A redução gradual começa em 2029, com extinção prevista em 2033.
+  Chamada de apoio: A equipe segue conferindo ICMS nas operações atuais enquanto prepara o cadastro, os documentos e os testes ligados ao IBS e à CBS.
+
+STORY_03.png
+  Tela: Consulte a fonte oficial desta pauta.
+  Chamada de apoio: Salve para a reunião de transição.
+  Sticker: Link · https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Link em STORY_03 · https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+
+Fontes para conferência:
+- EC 132/2023 · transição do consumo: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 15/12/2026 · Card único + Stories
+Tema: Cadastro fiscal
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Tem produto diferente que parece igual até a hora de emitir a nota.
+
+Imagine dois fertilizantes que a equipe chama pelo mesmo nome no balcão. Compare a ficha técnica e os dados do cadastro de cada item. Registre quem aprovou a mudança e o documento que sustenta o novo cadastro.
+
+Envie para quem cadastra produtos.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Quem valida o cadastro antes da primeira nota?
+  Chamada de apoio: Tem produto diferente que parece igual até a hora de emitir a nota.
+
+STORY_02.png
+  Tela: Descrição genérica pode esconder itens diferentes. Revise a ficha do fornecedor e os dados usados pelo emissor.
+  Chamada de apoio: Separe descrição comercial, classificação e origem. Confirme com o fiscal os campos aplicáveis antes de copiar uma ficha antiga.
+
+STORY_03.png
+  Tela: Envie para quem cadastra produtos.
+  Chamada de apoio: Envie para quem cadastra produtos.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 16/12/2026 · Carrossel + Stories
+Tema: IBS e CBS
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Uma simulação melhora quando a equipe sabe dizer de onde veio cada crédito previsto.
+
+Peça ao time que escolha uma compra real e localize o documento fiscal, o registro da entrada e os dados do fornecedor. Na estimativa de margem, identifique o que a equipe já confirmou e o que ainda depende de regra, documento ou sistema.
+
+Salve para revisar as premissas do preço.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O crédito que entrou na planilha já foi validado?
+  Chamada de apoio: Uma simulação melhora quando a equipe sabe dizer de onde veio cada crédito previsto.
+
+STORY_02.png
+  Tela: A LC 214 prevê condições para apropriação de créditos no regime regular. Olhar só o valor destacado no documento deixa perguntas abertas.
+  Chamada de apoio: Peça ao time que escolha uma compra real e localize o documento fiscal, o registro da entrada e os dados do fornecedor.
+
+STORY_03.png
+  Tela: Salve para revisar as premissas do preço.
+  Chamada de apoio: Salve para revisar as premissas do preço.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 214/2025 · IBS, CBS e produtor rural: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 17/12/2026 · Stories
+Tema: Reforma Tributária
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+O melhor teste do emissor é aquele que sua equipe reconhece da rotina.
+
+Escolha um documento emitido na rotina. Grave o modelo, a versão do emissor e a operação testada. Guarde o retorno do suporte e a data para repetir o teste depois da correção.
+
+Consulte o cronograma por modelo.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Como testar seu emissor sem começar do zero?
+  Chamada de apoio: O melhor teste do emissor é aquele que sua equipe reconhece da rotina.
+
+STORY_02.png
+  Tela: Escolha um documento emitido na rotina. Grave o modelo, a versão do emissor e a operação testada. Peça um teste com situação comum e outro com exceção, como devolução ou desconto.
+  Chamada de apoio: Peça um teste com situação comum e outro com exceção, como devolução ou desconto.
+
+STORY_03.png
+  Tela: Guarde o retorno do suporte e a data para repetir o teste depois da correção.
+  Chamada de apoio: Qual cenário seu emissor ainda não testou?
+  Sticker: Caixinha de perguntas · "Qual cenário seu emissor ainda não testou?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Qual cenário seu emissor ainda não testou?"
+
+Fontes para conferência:
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 18/12/2026 · Reel + Stories
+Tema: Venda futura
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+Venda futura começa com uma assinatura. Ela passa por várias mãos até virar entrega e pagamento.
+
+Se o contrato prevê um sinal agora e duas entregas depois, o financeiro precisa enxergar quanto foi recebido para cada etapa. Escolha um contrato que sua empresa já usa e marque as cláusulas que precisam de resposta antes da próxima assinatura.
+
+Envie para quem negocia vendas futuras.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O seu contrato define quem arca com o frete?
+  Chamada de apoio: Venda futura começa com uma assinatura. Ela passa por várias mãos até virar entrega e pagamento.
+
+STORY_02.png
+  Tela: Antes de assinar uma venda com entrega futura, eu separo preço, frete, sinal e data de entrega. É daí que saem as perguntas para o fiscal.
+  Chamada de apoio: O faturamento confere os documentos e o comercial verifica como o contrato trata variação de custo e reajuste. Leve os pontos para validação antes de prometer a margem.
+
+STORY_03.png
+  Tela: Envie para quem negocia vendas futuras.
+  Chamada de apoio: Envie para quem negocia vendas futuras.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- Decreto 13.194/2026 · tratamento do pagamento antecipado e fornecimento em cinco dias: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+MAYRA SOUZA · ROTEIRO DO REEL · 18/12
+
+CAPA (REEL_CAPA.png)
+Fechou preço para entrega futura? Releia o combinado.
+
+FALA PARA GRAVAR
+
+[1] Antes de assinar uma venda com entrega futura, eu separo preço, frete, sinal e data de entrega. É daí que saem as perguntas para o fiscal.
+
+[2] Se o contrato prevê um sinal agora e duas entregas depois, o financeiro precisa enxergar quanto foi recebido para cada etapa.
+
+[3] O faturamento confere os documentos e o comercial verifica como o contrato trata variação de custo e reajuste. Leve os pontos para validação antes de prometer a margem.
+
+[4] Escolha um contrato que sua empresa já usa e marque as cláusulas que precisam de resposta antes da próxima assinatura.
+
+Legenda do Reel: ver LEGENDA.txt nesta pasta.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 19/12/2026 · Card único + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+A negociação acabou para o comercial. Para o faturamento, ela pode estar só começando.
+
+Uma equipe pode confirmar um abatimento por volume só no fim do período. Outra precisa saber como ligar o valor às vendas envolvidas. Defina quem aprova a condição e como o faturamento recebe a informação.
+
+Salve para revisar um contrato.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Quem avisa o faturamento sobre o desconto?
+  Chamada de apoio: A negociação acabou para o comercial. Para o faturamento, ela pode estar só começando.
+
+STORY_02.png
+  Tela: Separe o desconto no pedido do abatimento negociado depois. Registre a condição e quando foi concedida.
+  Chamada de apoio: Leve contrato, pedido, nota e comprovante para validar o registro e simular a margem depois do desconto.
+
+STORY_03.png
+  Tela: Salve para revisar um contrato.
+  Chamada de apoio: Salve para revisar um contrato.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 20/12/2026 · Stories
+Tema: Rotina fiscal
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Às vezes a dúvida do comprador trava a venda porque ninguém sabe quem tem a resposta.
+
+Anote exatamente o que foi pedido e em qual documento o comprador precisa da informação. Guarde a resposta com data para a próxima operação parecida.
+
+Escolha um contato comercial e um fiscal.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O comprador pediu um dado fiscal. Quem responde?
+  Chamada de apoio: Às vezes a dúvida do comprador trava a venda porque ninguém sabe quem tem a resposta.
+
+STORY_02.png
+  Tela: Anote exatamente o que foi pedido e em qual documento o comprador precisa da informação. Procure quem conhece a operação e quem valida a regra. Encaminhe os dois com o pedido e a nota de exemplo.
+  Chamada de apoio: Procure quem conhece a operação e quem valida a regra. Encaminhe os dois com o pedido e a nota de exemplo.
+
+STORY_03.png
+  Tela: Guarde a resposta com data para a próxima operação parecida.
+  Chamada de apoio: Qual pedido fiscal demora mais para responder?
+  Sticker: Caixinha de perguntas · "Qual pedido fiscal demora mais para responder?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Qual pedido fiscal demora mais para responder?"
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 21/12/2026 · Carrossel + Stories
+Tema: ICMS no agro
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Um lote pode ter um contrato e várias entregas. É assim que eu separaria os documentos.
+
+Imagine três entregas feitas em datas diferentes. Marque o que saiu, o que foi faturado e o que o comprador pagou. Feche a revisão com uma lista curta: diferença, evidência, responsável e dia de retorno.
+
+Salve para o fechamento do próximo lote.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O volume contratado bate com o entregue?
+  Chamada de apoio: Um lote pode ter um contrato e várias entregas. É assim que eu separaria os documentos.
+
+STORY_02.png
+  Tela: Separe contrato, documentos de saída e registros de recebimento por entrega. Assim a equipe consegue conferir o lote sem refazer a negociação.
+  Chamada de apoio: Imagine três entregas feitas em datas diferentes. Marque o que saiu, o que foi faturado e o que o comprador pagou.
+
+STORY_03.png
+  Tela: Salve para o fechamento do próximo lote.
+  Chamada de apoio: Salve para o fechamento do próximo lote.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 22/12/2026 · Reel + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+Quando a margem vira número em reais, fica mais fácil discutir um desconto com o vendedor.
+
+Se o preço foi R$ 120 e os gastos variáveis foram R$ 90, a contribuição foi R$ 30 nesse exemplo. É o que fica para ajudar a pagar a estrutura e formar resultado. Faça isso com uma venda comum da sua empresa e peça ao fiscal para validar os tributos usados na planilha.
+
+Salve a conta para comparar com a sua.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Quanto sobra em reais no seu pedido mais vendido?
+  Chamada de apoio: Quando a margem vira número em reais, fica mais fácil discutir um desconto com o vendedor.
+
+STORY_02.png
+  Tela: Eu começo pelo preço de venda e tiro os custos e despesas variáveis atribuídos ao pedido.
+  Chamada de apoio: Agora troque só uma condição. Com R$ 8 a mais de despesa variável e o mesmo preço, o valor que sobra cai de R$ 30 para R$ 22.
+
+STORY_03.png
+  Tela: Salve a conta para comparar com a sua.
+  Chamada de apoio: Salve a conta para comparar com a sua.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+MAYRA SOUZA · ROTEIRO DO REEL · 22/12
+
+CAPA (REEL_CAPA.png)
+Margem em reais: quanto essa venda deixou?
+
+FALA PARA GRAVAR
+
+[1] Eu começo pelo preço de venda e tiro os custos e despesas variáveis atribuídos ao pedido.
+
+[2] Se o preço foi R$ 120 e os gastos variáveis foram R$ 90, a contribuição foi R$ 30 nesse exemplo. É o que fica para ajudar a pagar a estrutura e formar resultado.
+
+[3] Agora troque só uma condição. Com R$ 8 a mais de despesa variável e o mesmo preço, o valor que sobra cai de R$ 30 para R$ 22.
+
+[4] Faça isso com uma venda comum da sua empresa e peça ao fiscal para validar os tributos usados na planilha.
+
+Legenda do Reel: ver LEGENDA.txt nesta pasta.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 23/12/2026 · Carrossel + Stories
+Tema: ICMS
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Se a mesma diferença aparece todo mês, vale olhar de perto uma operação que mostre o problema.
+
+Exemplo ilustrativo: duas notas do mesmo produto receberam tratamentos diferentes. Verifique se as operações eram iguais antes de concluir que existe erro. Saia com uma pergunta que possa ser respondida pelos documentos: qual fato ou regra explica a diferença?
+
+Para conversar sobre revisão fiscal, fale comigo pelo WhatsApp do perfil.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Tem duas notas que sua equipe gostaria de comparar?
+  Chamada de apoio: Se a mesma diferença aparece todo mês, vale olhar de perto uma operação que mostre o problema.
+
+STORY_02.png
+  Tela: Comece por uma diferença que a equipe viu: cadastro repetido, mudança de destino ou tratamento fiscal que ninguém conseguiu explicar.
+  Chamada de apoio: Exemplo ilustrativo: duas notas do mesmo produto receberam tratamentos diferentes. Verifique se as operações eram iguais antes de concluir que existe erro.
+
+STORY_03.png
+  Tela: Para conversar sobre revisão fiscal, fale comigo pelo WhatsApp do perfil.
+  Chamada de apoio: Para conversar sobre revisão fiscal, fale comigo pelo WhatsApp do perfil.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 24/12/2026 · Card único + Stories
+Tema: Véspera de Natal
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Espero que a noite seja leve para você e para quem estiver por perto.
+
+Uma noite tranquila, com mesa posta e tempo para conversar.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Como costuma ser a véspera na sua casa?
+  Chamada de apoio: Espero que a noite seja leve para você e para quem estiver por perto.
+
+STORY_02.png
+  Tela: Uma noite tranquila, com mesa posta e tempo para conversar.
+  Chamada de apoio: Que os compromissos deem lugar aos bons encontros.
+
+STORY_03.png
+  Tela: Que os compromissos deem lugar aos bons encontros.
+  Chamada de apoio: Compartilhe com quem você quer por perto.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 25/12/2026 · Card único + Stories
+Tema: Natal
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Um Feliz Natal para clientes, colegas e para todo mundo que chegou por aqui neste ano.
+
+Desejo um dia de descanso e afeto para quem acompanha meu trabalho.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Qual lembrança boa o Natal traz para você?
+  Chamada de apoio: Um Feliz Natal para clientes, colegas e para todo mundo que chegou por aqui neste ano.
+
+STORY_02.png
+  Tela: Desejo um dia de descanso e afeto para quem acompanha meu trabalho.
+  Chamada de apoio: Obrigada pela companhia nas conversas deste ano.
+
+STORY_03.png
+  Tela: Obrigada pela companhia nas conversas deste ano.
+  Chamada de apoio: Compartilhe com quem você quer por perto.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 26/12/2026 · Stories
+Tema: Recesso
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Na volta do recesso, ajuda bastante ter o documento junto da pendência.
+
+Anote um ponto que precisa de resposta antes da próxima venda. Pode ser o cadastro de um produto ou uma divergência no preço. Deixe o exemplo ao lado da pendência. Isso evita começar tudo de novo na reunião.
+
+Guarde a anotação para a primeira reunião.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Entre o Natal e janeiro: uma pendência por vez.
+  Chamada de apoio: Na volta do recesso, ajuda bastante ter o documento junto da pendência.
+
+STORY_02.png
+  Tela: Anote um ponto que precisa de resposta antes da próxima venda. Pode ser o cadastro de um produto ou uma divergência no preço. Escreva quem tem o documento e quando vale retomar a conversa.
+  Chamada de apoio: Escreva quem tem o documento e quando vale retomar a conversa.
+
+STORY_03.png
+  Tela: Deixe o exemplo ao lado da pendência. Isso evita começar tudo de novo na reunião.
+  Chamada de apoio: Que assunto merece voltar à mesa em janeiro?
+  Sticker: Caixinha de perguntas · "Que assunto merece voltar à mesa em janeiro?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Que assunto merece voltar à mesa em janeiro?"
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 27/12/2026 · Carrossel + Stories
+Tema: Precificação no agro
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Duas propostas de compra podem mudar de ordem quando você coloca o frete na conta.
+
+Exemplo ilustrativo: venda a R$ 100 por saca, com R$ 78 de custos variáveis e R$ 9 de despesas variáveis. A contribuição é de R$ 13 por saca. Compare as propostas em reais por saca e veja de quem é o frete, o armazenamento e a comissão.
+
+Salve para a próxima negociação.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Você compara as propostas pelo valor que sobra por saca?
+  Chamada de apoio: Duas propostas de compra podem mudar de ordem quando você coloca o frete na conta.
+
+STORY_02.png
+  Tela: Comece pelo preço efetivo e separe os gastos variáveis que o vendedor assume para entregar o lote.
+  Chamada de apoio: Exemplo ilustrativo: venda a R$ 100 por saca, com R$ 78 de custos variáveis e R$ 9 de despesas variáveis. A contribuição é de R$ 13 por saca.
+
+STORY_03.png
+  Tela: Salve para a próxima negociação.
+  Chamada de apoio: Salve para a próxima negociação.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 28/12/2026 · Carrossel + Stories
+Tema: Reforma Tributária
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Quando o comprador pede uma alteração fiscal, vale abrir um pedido real com ele.
+
+Se o cliente pede mudança no faturamento, peça o motivo e um exemplo da operação. Leve isso para o fiscal e para o suporte do sistema. Registre o que foi acertado no pedido e repita o teste com a primeira venda do novo fluxo.
+
+Compartilhe com comercial e fiscal.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O comprador já pediu mudança no seu faturamento?
+  Chamada de apoio: Quando o comprador pede uma alteração fiscal, vale abrir um pedido real com ele.
+
+STORY_02.png
+  Tela: Numa negociação, comprador e fornecedor podem ter perguntas diferentes sobre documento, preço e eventual crédito.
+  Chamada de apoio: Se o cliente pede mudança no faturamento, peça o motivo e um exemplo da operação. Leve isso para o fiscal e para o suporte do sistema.
+
+STORY_03.png
+  Tela: Compartilhe com comercial e fiscal.
+  Chamada de apoio: Compartilhe com comercial e fiscal.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 214/2025 · IBS, CBS e produtor rural: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 29/12/2026 · Reel + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+No primeiro teste de preço, mexa em uma coisa de cada vez.
+
+Depois monte um segundo cenário. Mude só o frete, por exemplo. Veja em reais o que acontece com a margem. Use a mesma venda para conversar com comercial, financeiro e fiscal.
+
+Salve para revisar a tabela de janeiro.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Qual despesa mexeu mais no seu preço?
+  Chamada de apoio: No primeiro teste de preço, mexa em uma coisa de cada vez.
+
+STORY_02.png
+  Tela: Pegue um produto que vende bem e anote o preço atual, o custo, o frete e as demais despesas variáveis.
+  Chamada de apoio: Por fim, marque quais tributos a equipe já confirmou e quais estão na planilha como hipótese. Essa diferença evita discutir preço em cima de uma premissa solta.
+
+STORY_03.png
+  Tela: Salve para revisar a tabela de janeiro.
+  Chamada de apoio: Salve para revisar a tabela de janeiro.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+- LC 214/2025 · IBS, CBS e produtor rural: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
+
+MAYRA SOUZA · ROTEIRO DO REEL · 29/12
+
+CAPA (REEL_CAPA.png)
+Vai reajustar o preço em janeiro? Teste uma mudança por vez.
+
+FALA PARA GRAVAR
+
+[1] Pegue um produto que vende bem e anote o preço atual, o custo, o frete e as demais despesas variáveis.
+
+[2] Depois monte um segundo cenário. Mude só o frete, por exemplo. Veja em reais o que acontece com a margem.
+
+[3] Por fim, marque quais tributos a equipe já confirmou e quais estão na planilha como hipótese. Essa diferença evita discutir preço em cima de uma premissa solta.
+
+[4] Use a mesma venda para conversar com comercial, financeiro e fiscal.
+
+Legenda do Reel: ver LEGENDA.txt nesta pasta.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 30/12/2026 · Stories
+Tema: Reforma Tributária
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+A equipe consegue fazer um teste melhor com um exemplo na mão.
+
+Separe o modelo da nota, uma operação para testar e o contato do suporte. Na volta, peça o retorno do teste com a versão do sistema e o resultado registrado.
+
+Guarde o cronograma oficial.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Antes da virada, faça uma lista curta para o emissor.
+  Chamada de apoio: A equipe consegue fazer um teste melhor com um exemplo na mão.
+
+STORY_02.png
+  Tela: Separe o modelo da nota, uma operação para testar e o contato do suporte. Abra o cronograma oficial e registre a data aplicável ao modelo e à operação.
+  Chamada de apoio: Abra o cronograma oficial e registre a data aplicável ao modelo e à operação.
+
+STORY_03.png
+  Tela: Na volta, peça o retorno do teste com a versão do sistema e o resultado registrado.
+  Chamada de apoio: Quem vai testar o emissor na primeira semana?
+  Sticker: Caixinha de perguntas · "Quem vai testar o emissor na primeira semana?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Quem vai testar o emissor na primeira semana?"
+
+Fontes para conferência:
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 31/12/2026 · Card único + Stories
+Tema: Ano Novo
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Obrigada por dividir comigo as perguntas e os aprendizados deste ano.
+
+Obrigada a quem esteve por aqui, fez perguntas e dividiu situações do dia a dia da empresa comigo.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O que você quer levar para 2027?
+  Chamada de apoio: Obrigada por dividir comigo as perguntas e os aprendizados deste ano.
+
+STORY_02.png
+  Tela: Obrigada a quem esteve por aqui, fez perguntas e dividiu situações do dia a dia da empresa comigo.
+  Chamada de apoio: Desejo saúde, bons encontros e um começo de ano tranquilo.
+
+STORY_03.png
+  Tela: Desejo saúde, bons encontros e um começo de ano tranquilo.
+  Chamada de apoio: Compartilhe com quem você quer por perto.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 01/01/2027 · Stories
+Tema: 2027
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Desejo um primeiro dia tranquilo para você e sua família.
+
+Hoje desejo descanso e boas companhias. Escreva a primeira pergunta e deixe para a equipe responder na semana útil.
+
+Manda na caixinha.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Feliz 2027, com tempo para o que importa.
+  Chamada de apoio: Desejo um primeiro dia tranquilo para você e sua família.
+
+STORY_02.png
+  Tela: Hoje desejo descanso e boas companhias. Na volta, escolha uma decisão que merece ser discutida com calma: preço, compras ou faturamento.
+  Chamada de apoio: Na volta, escolha uma decisão que merece ser discutida com calma: preço, compras ou faturamento.
+
+STORY_03.png
+  Tela: Escreva a primeira pergunta e deixe para a equipe responder na semana útil.
+  Chamada de apoio: Qual assunto você quer ver aqui em janeiro?
+  Sticker: Caixinha de perguntas · "Qual assunto você quer ver aqui em janeiro?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Qual assunto você quer ver aqui em janeiro?"
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 02/01/2027 · Carrossel + Stories
+Tema: ICMS
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+O produto é o mesmo. A rota é outra. Essa diferença merece uma conferência.
+
+Exemplo: você vende o mesmo produto para dois compradores. Um está no seu estado, o outro recebe em outra UF. Compare também quem contrata o transporte. Se é uma rota nova de venda, defina quem confere a primeira emissão e onde registrar a orientação.
+
+Guarde para a primeira nota da nova rota.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Seu time já vende para mais de um estado?
+  Chamada de apoio: O produto é o mesmo. A rota é outra. Essa diferença merece uma conferência.
+
+STORY_02.png
+  Tela: Compare a operação nova com a que serviu de modelo. Comece por origem, destino, cliente e finalidade da venda.
+  Chamada de apoio: Exemplo: você vende o mesmo produto para dois compradores. Um está no seu estado, o outro recebe em outra UF. Compare também quem contrata o transporte.
+
+STORY_03.png
+  Tela: Guarde para a primeira nota da nova rota.
+  Chamada de apoio: Guarde para a primeira nota da nova rota.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 03/01/2027 · Stories
+Tema: Rotina fiscal
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Deixe os arquivos juntos hoje para amanhã começar pela conversa.
+
+Separe um pedido comum, a nota da venda e a planilha de preço que a equipe usou. Peça que o comercial e o fiscal abram os mesmos arquivos durante a conversa.
+
+Anote o número do pedido.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Três documentos para a reunião de amanhã.
+  Chamada de apoio: Deixe os arquivos juntos hoje para amanhã começar pela conversa.
+
+STORY_02.png
+  Tela: Separe um pedido comum, a nota da venda e a planilha de preço que a equipe usou. Leve também uma pergunta sobre frete, desconto ou tributação. Escolha algo que você consiga conferir nesse pedido.
+  Chamada de apoio: Leve também uma pergunta sobre frete, desconto ou tributação. Escolha algo que você consiga conferir nesse pedido.
+
+STORY_03.png
+  Tela: Peça que o comercial e o fiscal abram os mesmos arquivos durante a conversa.
+  Chamada de apoio: Que venda merece ser sua primeira revisão do ano?
+  Sticker: Caixinha de perguntas · "Que venda merece ser sua primeira revisão do ano?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Que venda merece ser sua primeira revisão do ano?"
+
+######################################################################
+
+MAYRA SOUZA · @mayrafc.souza · 04/01/2027 · Reel + Stories
+Tema: Reunião fiscal
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+A primeira reunião fiscal pode sair do discurso e terminar com uma tarefa que alguém consegue fazer.
+
+Para cada uma, coloco pedido, nota e custo lado a lado. Pergunto o que o comercial combinou e o que o fiscal conseguiu registrar. Se você encontrou uma diferença recorrente de ICMS ou margem, escolha um pedido que mostre a dúvida e me chame pelo WhatsApp do perfil.
+
+Envie para quem vai participar.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Que pedido você vai levar para a reunião?
+  Chamada de apoio: A primeira reunião fiscal pode sair do discurso e terminar com uma tarefa que alguém consegue fazer.
+
+STORY_02.png
+  Tela: Eu levaria uma venda que acontece toda semana e outra que deu trabalho, como uma devolução ou um pedido com frete diferente.
+  Chamada de apoio: No fim da reunião, eu quero a decisão escrita: o que testar, quem assume a tarefa e quando a equipe vai conferir de novo.
+
+STORY_03.png
+  Tela: Envie para quem vai participar.
+  Chamada de apoio: Envie para quem vai participar.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- EC 132/2023 · transição do consumo: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+
+MAYRA SOUZA · ROTEIRO DO REEL · 04/01
+
+CAPA (REEL_CAPA.png)
+Primeira reunião fiscal de 2027: leve um pedido inteiro.
+
+FALA PARA GRAVAR
+
+[1] Eu levaria uma venda que acontece toda semana e outra que deu trabalho, como uma devolução ou um pedido com frete diferente.
+
+[2] Para cada uma, coloco pedido, nota e custo lado a lado. Pergunto o que o comercial combinou e o que o fiscal conseguiu registrar.
+
+[3] No fim da reunião, eu quero a decisão escrita: o que testar, quem assume a tarefa e quando a equipe vai conferir de novo.
+
+[4] Se você encontrou uma diferença recorrente de ICMS ou margem, escolha um pedido que mostre a dúvida e me chame pelo WhatsApp do perfil.
+
+Legenda do Reel: ver LEGENDA.txt nesta pasta.
+
+######################################################################
