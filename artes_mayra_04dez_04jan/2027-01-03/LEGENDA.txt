@@ -1,0 +1,36 @@
+MAYRA SOUZA · @mayrafc.souza · 03/01/2027 · Stories
+Tema: Rotina fiscal
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Deixe os arquivos juntos hoje para amanhã começar pela conversa.
+
+Separe um pedido comum, a nota da venda e a planilha de preço que a equipe usou. Peça que o comercial e o fiscal abram os mesmos arquivos durante a conversa.
+
+Anote o número do pedido.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Três documentos para a reunião de amanhã.
+  Chamada de apoio: Deixe os arquivos juntos hoje para amanhã começar pela conversa.
+
+STORY_02.png
+  Tela: Separe um pedido comum, a nota da venda e a planilha de preço que a equipe usou. Leve também uma pergunta sobre frete, desconto ou tributação. Escolha algo que você consiga conferir nesse pedido.
+  Chamada de apoio: Leve também uma pergunta sobre frete, desconto ou tributação. Escolha algo que você consiga conferir nesse pedido.
+
+STORY_03.png
+  Tela: Peça que o comercial e o fiscal abram os mesmos arquivos durante a conversa.
+  Chamada de apoio: Que venda merece ser sua primeira revisão do ano?
+  Sticker: Caixinha de perguntas · "Que venda merece ser sua primeira revisão do ano?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Que venda merece ser sua primeira revisão do ano?"

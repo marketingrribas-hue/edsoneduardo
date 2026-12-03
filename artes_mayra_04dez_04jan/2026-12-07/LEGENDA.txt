@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 07/12/2026 · Carrossel + Stories
+Tema: ICMS no agro
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Antes de emitir, vale perguntar o que mudou de uma operação para a outra.
+
+Imagine que a mesma fazenda venda um lote para um comprador do estado e outro para fora. Organize os pedidos em duas linhas na planilha. Antes de replicar a nota anterior, confirme com o fiscal a regra vigente para aquela venda e os documentos exigidos.
+
+Salve para o próximo faturamento.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Você tem uma venda interna e outra interestadual para comparar?
+  Chamada de apoio: Antes de emitir, vale perguntar o que mudou de uma operação para a outra.
+
+STORY_02.png
+  Tela: A descrição “soja” identifica o produto. A origem, o destino e a operação completam a análise do ICMS.
+  Chamada de apoio: Imagine que a mesma fazenda venda um lote para um comprador do estado e outro para fora. Organize os pedidos em duas linhas na planilha.
+
+STORY_03.png
+  Tela: Salve para o próximo faturamento.
+  Chamada de apoio: Salve para o próximo faturamento.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.

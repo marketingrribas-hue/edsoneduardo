@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 22/12/2026 · Reel + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+Quando a margem vira número em reais, fica mais fácil discutir um desconto com o vendedor.
+
+Se o preço foi R$ 120 e os gastos variáveis foram R$ 90, a contribuição foi R$ 30 nesse exemplo. É o que fica para ajudar a pagar a estrutura e formar resultado. Faça isso com uma venda comum da sua empresa e peça ao fiscal para validar os tributos usados na planilha.
+
+Salve a conta para comparar com a sua.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Quanto sobra em reais no seu pedido mais vendido?
+  Chamada de apoio: Quando a margem vira número em reais, fica mais fácil discutir um desconto com o vendedor.
+
+STORY_02.png
+  Tela: Eu começo pelo preço de venda e tiro os custos e despesas variáveis atribuídos ao pedido.
+  Chamada de apoio: Agora troque só uma condição. Com R$ 8 a mais de despesa variável e o mesmo preço, o valor que sobra cai de R$ 30 para R$ 22.
+
+STORY_03.png
+  Tela: Salve a conta para comparar com a sua.
+  Chamada de apoio: Salve a conta para comparar com a sua.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.

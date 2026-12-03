@@ -1,0 +1,32 @@
+MAYRA SOUZA · @mayrafc.souza · 25/12/2026 · Card único + Stories
+Tema: Natal
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Um Feliz Natal para clientes, colegas e para todo mundo que chegou por aqui neste ano.
+
+Desejo um dia de descanso e afeto para quem acompanha meu trabalho.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Qual lembrança boa o Natal traz para você?
+  Chamada de apoio: Um Feliz Natal para clientes, colegas e para todo mundo que chegou por aqui neste ano.
+
+STORY_02.png
+  Tela: Desejo um dia de descanso e afeto para quem acompanha meu trabalho.
+  Chamada de apoio: Obrigada pela companhia nas conversas deste ano.
+
+STORY_03.png
+  Tela: Obrigada pela companhia nas conversas deste ano.
+  Chamada de apoio: Compartilhe com quem você quer por perto.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png

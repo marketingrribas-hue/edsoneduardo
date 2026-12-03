@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 28/12/2026 · Carrossel + Stories
+Tema: Reforma Tributária
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Quando o comprador pede uma alteração fiscal, vale abrir um pedido real com ele.
+
+Se o cliente pede mudança no faturamento, peça o motivo e um exemplo da operação. Leve isso para o fiscal e para o suporte do sistema. Registre o que foi acertado no pedido e repita o teste com a primeira venda do novo fluxo.
+
+Compartilhe com comercial e fiscal.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O comprador já pediu mudança no seu faturamento?
+  Chamada de apoio: Quando o comprador pede uma alteração fiscal, vale abrir um pedido real com ele.
+
+STORY_02.png
+  Tela: Numa negociação, comprador e fornecedor podem ter perguntas diferentes sobre documento, preço e eventual crédito.
+  Chamada de apoio: Se o cliente pede mudança no faturamento, peça o motivo e um exemplo da operação. Leve isso para o fiscal e para o suporte do sistema.
+
+STORY_03.png
+  Tela: Compartilhe com comercial e fiscal.
+  Chamada de apoio: Compartilhe com comercial e fiscal.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 214/2025 · IBS, CBS e produtor rural: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

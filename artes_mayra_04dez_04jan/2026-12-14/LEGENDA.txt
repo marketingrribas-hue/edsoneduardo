@@ -1,0 +1,43 @@
+MAYRA SOUZA · @mayrafc.souza · 14/12/2026 · Carrossel + Stories
+Tema: Reforma Tributária
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+O ano virou e a rotina fiscal continua. Separe o que segue rodando do que entrou no calendário da Reforma.
+
+A equipe segue conferindo ICMS nas operações atuais enquanto prepara o cadastro, os documentos e os testes ligados ao IBS e à CBS. Use uma venda real para conferir as duas listas no mesmo sistema. Anote o que já funciona e o que exige teste.
+
+Salve para a reunião de transição.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Sua equipe sabe o que continua em 2027?
+  Chamada de apoio: O ano virou e a rotina fiscal continua. Separe o que segue rodando do que entrou no calendário da Reforma.
+
+STORY_02.png
+  Tela: A transição foi desenhada em fases. O ICMS permanece em 2027. A redução gradual começa em 2029, com extinção prevista em 2033.
+  Chamada de apoio: A equipe segue conferindo ICMS nas operações atuais enquanto prepara o cadastro, os documentos e os testes ligados ao IBS e à CBS.
+
+STORY_03.png
+  Tela: Consulte a fonte oficial desta pauta.
+  Chamada de apoio: Salve para a reunião de transição.
+  Sticker: Link · https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Link em STORY_03 · https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+
+Fontes para conferência:
+- EC 132/2023 · transição do consumo: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

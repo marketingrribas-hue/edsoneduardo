@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 23/12/2026 · Carrossel + Stories
+Tema: ICMS
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Se a mesma diferença aparece todo mês, vale olhar de perto uma operação que mostre o problema.
+
+Exemplo ilustrativo: duas notas do mesmo produto receberam tratamentos diferentes. Verifique se as operações eram iguais antes de concluir que existe erro. Saia com uma pergunta que possa ser respondida pelos documentos: qual fato ou regra explica a diferença?
+
+Para conversar sobre revisão fiscal, fale comigo pelo WhatsApp do perfil.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Tem duas notas que sua equipe gostaria de comparar?
+  Chamada de apoio: Se a mesma diferença aparece todo mês, vale olhar de perto uma operação que mostre o problema.
+
+STORY_02.png
+  Tela: Comece por uma diferença que a equipe viu: cadastro repetido, mudança de destino ou tratamento fiscal que ninguém conseguiu explicar.
+  Chamada de apoio: Exemplo ilustrativo: duas notas do mesmo produto receberam tratamentos diferentes. Verifique se as operações eram iguais antes de concluir que existe erro.
+
+STORY_03.png
+  Tela: Para conversar sobre revisão fiscal, fale comigo pelo WhatsApp do perfil.
+  Chamada de apoio: Para conversar sobre revisão fiscal, fale comigo pelo WhatsApp do perfil.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.

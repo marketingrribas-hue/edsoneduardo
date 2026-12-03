@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 05/12/2026 · Stories
+Tema: Reforma Tributária
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+A primeira pergunta é mais simples do que parece.
+
+NF-e de mercadoria e NFS-e de serviço têm modelos próprios. Anote os documentos que sua empresa usa. Peça ao fornecedor do sistema o resultado do teste e a versão do emissor usada.
+
+Abra o cronograma oficial.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Qual nota sua empresa emite?
+  Chamada de apoio: A primeira pergunta é mais simples do que parece.
+
+STORY_02.png
+  Tela: NF-e de mercadoria e NFS-e de serviço têm modelos próprios. Anote os documentos que sua empresa usa. No cronograma oficial, procure o modelo e a situação da sua empresa antes de marcar a data no calendário.
+  Chamada de apoio: No cronograma oficial, procure o modelo e a situação da sua empresa antes de marcar a data no calendário.
+
+STORY_03.png
+  Tela: Peça ao fornecedor do sistema o resultado do teste e a versão do emissor usada.
+  Chamada de apoio: Mercadoria, serviço ou os dois?
+  Sticker: Caixinha de perguntas · "Mercadoria, serviço ou os dois?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Mercadoria, serviço ou os dois?"
+
+Fontes para conferência:
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

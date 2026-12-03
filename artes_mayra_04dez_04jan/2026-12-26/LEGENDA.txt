@@ -1,0 +1,36 @@
+MAYRA SOUZA · @mayrafc.souza · 26/12/2026 · Stories
+Tema: Recesso
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Na volta do recesso, ajuda bastante ter o documento junto da pendência.
+
+Anote um ponto que precisa de resposta antes da próxima venda. Pode ser o cadastro de um produto ou uma divergência no preço. Deixe o exemplo ao lado da pendência. Isso evita começar tudo de novo na reunião.
+
+Guarde a anotação para a primeira reunião.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Entre o Natal e janeiro: uma pendência por vez.
+  Chamada de apoio: Na volta do recesso, ajuda bastante ter o documento junto da pendência.
+
+STORY_02.png
+  Tela: Anote um ponto que precisa de resposta antes da próxima venda. Pode ser o cadastro de um produto ou uma divergência no preço. Escreva quem tem o documento e quando vale retomar a conversa.
+  Chamada de apoio: Escreva quem tem o documento e quando vale retomar a conversa.
+
+STORY_03.png
+  Tela: Deixe o exemplo ao lado da pendência. Isso evita começar tudo de novo na reunião.
+  Chamada de apoio: Que assunto merece voltar à mesa em janeiro?
+  Sticker: Caixinha de perguntas · "Que assunto merece voltar à mesa em janeiro?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Que assunto merece voltar à mesa em janeiro?"

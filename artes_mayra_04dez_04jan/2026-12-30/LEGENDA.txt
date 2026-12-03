@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 30/12/2026 · Stories
+Tema: Reforma Tributária
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+A equipe consegue fazer um teste melhor com um exemplo na mão.
+
+Separe o modelo da nota, uma operação para testar e o contato do suporte. Na volta, peça o retorno do teste com a versão do sistema e o resultado registrado.
+
+Guarde o cronograma oficial.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Antes da virada, faça uma lista curta para o emissor.
+  Chamada de apoio: A equipe consegue fazer um teste melhor com um exemplo na mão.
+
+STORY_02.png
+  Tela: Separe o modelo da nota, uma operação para testar e o contato do suporte. Abra o cronograma oficial e registre a data aplicável ao modelo e à operação.
+  Chamada de apoio: Abra o cronograma oficial e registre a data aplicável ao modelo e à operação.
+
+STORY_03.png
+  Tela: Na volta, peça o retorno do teste com a versão do sistema e o resultado registrado.
+  Chamada de apoio: Quem vai testar o emissor na primeira semana?
+  Sticker: Caixinha de perguntas · "Quem vai testar o emissor na primeira semana?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Quem vai testar o emissor na primeira semana?"
+
+Fontes para conferência:
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

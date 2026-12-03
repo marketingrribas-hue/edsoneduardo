@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 15/12/2026 · Card único + Stories
+Tema: Cadastro fiscal
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Tem produto diferente que parece igual até a hora de emitir a nota.
+
+Imagine dois fertilizantes que a equipe chama pelo mesmo nome no balcão. Compare a ficha técnica e os dados do cadastro de cada item. Registre quem aprovou a mudança e o documento que sustenta o novo cadastro.
+
+Envie para quem cadastra produtos.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Quem valida o cadastro antes da primeira nota?
+  Chamada de apoio: Tem produto diferente que parece igual até a hora de emitir a nota.
+
+STORY_02.png
+  Tela: Descrição genérica pode esconder itens diferentes. Revise a ficha do fornecedor e os dados usados pelo emissor.
+  Chamada de apoio: Separe descrição comercial, classificação e origem. Confirme com o fiscal os campos aplicáveis antes de copiar uma ficha antiga.
+
+STORY_03.png
+  Tela: Envie para quem cadastra produtos.
+  Chamada de apoio: Envie para quem cadastra produtos.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.

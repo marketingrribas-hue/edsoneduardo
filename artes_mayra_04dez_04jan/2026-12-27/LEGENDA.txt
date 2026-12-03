@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 27/12/2026 · Carrossel + Stories
+Tema: Precificação no agro
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Duas propostas de compra podem mudar de ordem quando você coloca o frete na conta.
+
+Exemplo ilustrativo: venda a R$ 100 por saca, com R$ 78 de custos variáveis e R$ 9 de despesas variáveis. A contribuição é de R$ 13 por saca. Compare as propostas em reais por saca e veja de quem é o frete, o armazenamento e a comissão.
+
+Salve para a próxima negociação.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Você compara as propostas pelo valor que sobra por saca?
+  Chamada de apoio: Duas propostas de compra podem mudar de ordem quando você coloca o frete na conta.
+
+STORY_02.png
+  Tela: Comece pelo preço efetivo e separe os gastos variáveis que o vendedor assume para entregar o lote.
+  Chamada de apoio: Exemplo ilustrativo: venda a R$ 100 por saca, com R$ 78 de custos variáveis e R$ 9 de despesas variáveis. A contribuição é de R$ 13 por saca.
+
+STORY_03.png
+  Tela: Salve para a próxima negociação.
+  Chamada de apoio: Salve para a próxima negociação.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.

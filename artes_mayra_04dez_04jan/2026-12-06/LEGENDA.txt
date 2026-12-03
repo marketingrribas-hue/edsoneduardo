@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 06/12/2026 · Card único + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+A mesma venda pode mudar bastante quando uma condição sai da planilha e vai para o pedido.
+
+Exemplo: uma venda de R$ 100 com R$ 75 de custos e despesas variáveis deixa R$ 25 de margem de contribuição. Mostre ao vendedor a margem em reais antes e depois do desconto.
+
+Envie para quem aprova preços.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Quanto sobra quando você dá desconto?
+  Chamada de apoio: A mesma venda pode mudar bastante quando uma condição sai da planilha e vai para o pedido.
+
+STORY_02.png
+  Tela: Confira o custo, as despesas variáveis e as condições do pedido antes de liberar o desconto.
+  Chamada de apoio: Se você tirar R$ 10 do preço e esses gastos ficarem iguais, sobram R$ 15. A margem de contribuição cai 40% em reais.
+
+STORY_03.png
+  Tela: Envie para quem aprova preços.
+  Chamada de apoio: Envie para quem aprova preços.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.

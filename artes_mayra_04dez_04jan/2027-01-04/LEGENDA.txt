@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 04/01/2027 · Reel + Stories
+Tema: Reunião fiscal
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+A primeira reunião fiscal pode sair do discurso e terminar com uma tarefa que alguém consegue fazer.
+
+Para cada uma, coloco pedido, nota e custo lado a lado. Pergunto o que o comercial combinou e o que o fiscal conseguiu registrar. Se você encontrou uma diferença recorrente de ICMS ou margem, escolha um pedido que mostre a dúvida e me chame pelo WhatsApp do perfil.
+
+Envie para quem vai participar.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Que pedido você vai levar para a reunião?
+  Chamada de apoio: A primeira reunião fiscal pode sair do discurso e terminar com uma tarefa que alguém consegue fazer.
+
+STORY_02.png
+  Tela: Eu levaria uma venda que acontece toda semana e outra que deu trabalho, como uma devolução ou um pedido com frete diferente.
+  Chamada de apoio: No fim da reunião, eu quero a decisão escrita: o que testar, quem assume a tarefa e quando a equipe vai conferir de novo.
+
+STORY_03.png
+  Tela: Envie para quem vai participar.
+  Chamada de apoio: Envie para quem vai participar.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- EC 132/2023 · transição do consumo: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 11/12/2026 · Carrossel + Stories
+Tema: ICMS no agro
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+O fato de a nota anterior ter saído de um jeito não resolve a próxima venda.
+
+Imagine uma venda de milho. A pergunta começa pelo estado, pelo produto e pela operação específica que será documentada. Guarde com o pedido o fundamento e a orientação usada na emissão. Em Mato Grosso, procure o RICMS e a orientação atual da Sefaz para a operação.
+
+Salve para a próxima operação rural.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Qual regra sustenta a nota que sua equipe usa?
+  Chamada de apoio: O fato de a nota anterior ter saído de um jeito não resolve a próxima venda.
+
+STORY_02.png
+  Tela: Diferimento é o adiamento do lançamento ou recolhimento para uma etapa prevista na regra aplicável.
+  Chamada de apoio: Imagine uma venda de milho. A pergunta começa pelo estado, pelo produto e pela operação específica que será documentada.
+
+STORY_03.png
+  Tela: Salve para a próxima operação rural.
+  Chamada de apoio: Salve para a próxima operação rural.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- SEFAZ-MT · consulta sobre operações diferidas · referência contextual: https://app1.sefaz.mt.gov.br/sistema/legislacao/respostaconsulta.nsf/e5bc6d6faccd1b0784257c8b0052cf2a/1a730b75abe0eaf9842582340071f2ee
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.

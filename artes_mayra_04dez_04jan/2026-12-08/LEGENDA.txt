@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 08/12/2026 · Carrossel + Stories
+Tema: Reforma Tributária
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Parcelar a entrega muda a pergunta que o financeiro precisa fazer.
+
+Exemplo: um pedido tem duas entregas. A primeira acontece dentro do prazo. A segunda fica para depois. Separe o valor do sinal que corresponde a cada entrega. Junte financeiro e faturamento para testar como o sistema liga o sinal, as entregas e os documentos. Confirme o enquadramento antes de aplicar a regra.
+
+Envie para quem registra adiantamentos.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Seu sistema sabe a qual entrega pertence o sinal?
+  Chamada de apoio: Parcelar a entrega muda a pergunta que o financeiro precisa fazer.
+
+STORY_02.png
+  Tela: O Decreto 13.194/2026 prevê dispensa do documento relativo à parcela antecipada quando o fornecimento ocorre em até cinco dias do pagamento e os demais requisitos são cumpridos.
+  Chamada de apoio: Exemplo: um pedido tem duas entregas. A primeira acontece dentro do prazo. A segunda fica para depois. Separe o valor do sinal que corresponde a cada entrega.
+
+STORY_03.png
+  Tela: Consulte a fonte oficial desta pauta.
+  Chamada de apoio: Envie para quem registra adiantamentos.
+  Sticker: Link · https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Link em STORY_03 · https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+
+Fontes para conferência:
+- Decreto 13.194/2026 · tratamento do pagamento antecipado e fornecimento em cinco dias: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

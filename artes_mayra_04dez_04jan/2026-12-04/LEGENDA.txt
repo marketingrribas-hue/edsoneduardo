@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 04/12/2026 · Carrossel + Stories
+Tema: Reforma Tributária
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Se alguém te perguntar por onde começar, leve um pedido para a mesa.
+
+O pedido mostra o que foi combinado. A nota registra a operação. O financeiro mostra quando e quanto entrou. Coloque os três lado a lado. Saia da reunião com uma tarefa para cada área: revisar cadastro, testar o emissor e conferir como o recebimento aparece no caixa.
+
+Salve e escolha dois pedidos para testar.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Seu fiscal usa o mesmo exemplo que o comercial?
+  Chamada de apoio: Se alguém te perguntar por onde começar, leve um pedido para a mesa.
+
+STORY_02.png
+  Tela: Pegue uma venda que acontece toda semana. Separe o pedido, a nota e o comprovante de recebimento.
+  Chamada de apoio: O pedido mostra o que foi combinado. A nota registra a operação. O financeiro mostra quando e quanto entrou. Coloque os três lado a lado.
+
+STORY_03.png
+  Tela: Salve e escolha dois pedidos para testar.
+  Chamada de apoio: Salve e escolha dois pedidos para testar.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- EC 132/2023 · transição do consumo: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

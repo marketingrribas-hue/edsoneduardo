@@ -1,0 +1,45 @@
+MAYRA SOUZA · @mayrafc.souza · 13/12/2026 · Stories
+Tema: Precificação
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Um frete assumido no fechamento pode mudar a margem de um pedido inteiro.
+
+Anote quem contrata o transporte e quem paga a conta em cada canal. Compare uma entrega perto e outra longe. Veja quanto sobra em cada pedido.
+
+Leve um pedido com frete à reunião.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O frete entrou na conta do preço?
+  Chamada de apoio: Um frete assumido no fechamento pode mudar a margem de um pedido inteiro.
+
+STORY_02.png
+  Tela: Anote quem contrata o transporte e quem paga a conta em cada canal. Separe o custo comercial do frete da análise fiscal da operação. Peça à equipe que confira o tratamento nos documentos.
+  Chamada de apoio: Separe o custo comercial do frete da análise fiscal da operação. Peça à equipe que confira o tratamento nos documentos.
+
+STORY_03.png
+  Tela: Compare uma entrega perto e outra longe. Veja quanto sobra em cada pedido.
+  Chamada de apoio: A empresa oferece frete por conta própria?
+  Sticker: Caixinha de perguntas · "A empresa oferece frete por conta própria?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "A empresa oferece frete por conta própria?"
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.

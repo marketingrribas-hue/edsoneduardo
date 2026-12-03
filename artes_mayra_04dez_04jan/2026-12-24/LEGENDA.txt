@@ -1,0 +1,32 @@
+MAYRA SOUZA · @mayrafc.souza · 24/12/2026 · Card único + Stories
+Tema: Véspera de Natal
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Espero que a noite seja leve para você e para quem estiver por perto.
+
+Uma noite tranquila, com mesa posta e tempo para conversar.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Como costuma ser a véspera na sua casa?
+  Chamada de apoio: Espero que a noite seja leve para você e para quem estiver por perto.
+
+STORY_02.png
+  Tela: Uma noite tranquila, com mesa posta e tempo para conversar.
+  Chamada de apoio: Que os compromissos deem lugar aos bons encontros.
+
+STORY_03.png
+  Tela: Que os compromissos deem lugar aos bons encontros.
+  Chamada de apoio: Compartilhe com quem você quer por perto.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png

@@ -1,0 +1,36 @@
+MAYRA SOUZA · @mayrafc.souza · 01/01/2027 · Stories
+Tema: 2027
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Desejo um primeiro dia tranquilo para você e sua família.
+
+Hoje desejo descanso e boas companhias. Escreva a primeira pergunta e deixe para a equipe responder na semana útil.
+
+Manda na caixinha.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Feliz 2027, com tempo para o que importa.
+  Chamada de apoio: Desejo um primeiro dia tranquilo para você e sua família.
+
+STORY_02.png
+  Tela: Hoje desejo descanso e boas companhias. Na volta, escolha uma decisão que merece ser discutida com calma: preço, compras ou faturamento.
+  Chamada de apoio: Na volta, escolha uma decisão que merece ser discutida com calma: preço, compras ou faturamento.
+
+STORY_03.png
+  Tela: Escreva a primeira pergunta e deixe para a equipe responder na semana útil.
+  Chamada de apoio: Qual assunto você quer ver aqui em janeiro?
+  Sticker: Caixinha de perguntas · "Qual assunto você quer ver aqui em janeiro?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Qual assunto você quer ver aqui em janeiro?"

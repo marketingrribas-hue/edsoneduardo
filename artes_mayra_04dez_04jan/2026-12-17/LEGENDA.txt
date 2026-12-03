@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 17/12/2026 · Stories
+Tema: Reforma Tributária
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+O melhor teste do emissor é aquele que sua equipe reconhece da rotina.
+
+Escolha um documento emitido na rotina. Grave o modelo, a versão do emissor e a operação testada. Guarde o retorno do suporte e a data para repetir o teste depois da correção.
+
+Consulte o cronograma por modelo.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Como testar seu emissor sem começar do zero?
+  Chamada de apoio: O melhor teste do emissor é aquele que sua equipe reconhece da rotina.
+
+STORY_02.png
+  Tela: Escolha um documento emitido na rotina. Grave o modelo, a versão do emissor e a operação testada. Peça um teste com situação comum e outro com exceção, como devolução ou desconto.
+  Chamada de apoio: Peça um teste com situação comum e outro com exceção, como devolução ou desconto.
+
+STORY_03.png
+  Tela: Guarde o retorno do suporte e a data para repetir o teste depois da correção.
+  Chamada de apoio: Qual cenário seu emissor ainda não testou?
+  Sticker: Caixinha de perguntas · "Qual cenário seu emissor ainda não testou?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Qual cenário seu emissor ainda não testou?"
+
+Fontes para conferência:
+- Receita Federal · cronograma de documentos eletrônicos: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

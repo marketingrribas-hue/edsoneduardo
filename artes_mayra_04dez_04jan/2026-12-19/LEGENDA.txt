@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 19/12/2026 · Card único + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+A negociação acabou para o comercial. Para o faturamento, ela pode estar só começando.
+
+Uma equipe pode confirmar um abatimento por volume só no fim do período. Outra precisa saber como ligar o valor às vendas envolvidas. Defina quem aprova a condição e como o faturamento recebe a informação.
+
+Salve para revisar um contrato.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Quem avisa o faturamento sobre o desconto?
+  Chamada de apoio: A negociação acabou para o comercial. Para o faturamento, ela pode estar só começando.
+
+STORY_02.png
+  Tela: Separe o desconto no pedido do abatimento negociado depois. Registre a condição e quando foi concedida.
+  Chamada de apoio: Leve contrato, pedido, nota e comprovante para validar o registro e simular a margem depois do desconto.
+
+STORY_03.png
+  Tela: Salve para revisar um contrato.
+  Chamada de apoio: Salve para revisar um contrato.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.

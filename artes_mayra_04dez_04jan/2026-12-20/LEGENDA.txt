@@ -1,0 +1,43 @@
+MAYRA SOUZA · @mayrafc.souza · 20/12/2026 · Stories
+Tema: Rotina fiscal
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+Às vezes a dúvida do comprador trava a venda porque ninguém sabe quem tem a resposta.
+
+Anote exatamente o que foi pedido e em qual documento o comprador precisa da informação. Guarde a resposta com data para a próxima operação parecida.
+
+Escolha um contato comercial e um fiscal.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O comprador pediu um dado fiscal. Quem responde?
+  Chamada de apoio: Às vezes a dúvida do comprador trava a venda porque ninguém sabe quem tem a resposta.
+
+STORY_02.png
+  Tela: Anote exatamente o que foi pedido e em qual documento o comprador precisa da informação. Procure quem conhece a operação e quem valida a regra. Encaminhe os dois com o pedido e a nota de exemplo.
+  Chamada de apoio: Procure quem conhece a operação e quem valida a regra. Encaminhe os dois com o pedido e a nota de exemplo.
+
+STORY_03.png
+  Tela: Guarde a resposta com data para a próxima operação parecida.
+  Chamada de apoio: Qual pedido fiscal demora mais para responder?
+  Sticker: Caixinha de perguntas · "Qual pedido fiscal demora mais para responder?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Qual pedido fiscal demora mais para responder?"
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.

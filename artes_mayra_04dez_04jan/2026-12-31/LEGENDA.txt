@@ -1,0 +1,32 @@
+MAYRA SOUZA · @mayrafc.souza · 31/12/2026 · Card único + Stories
+Tema: Ano Novo
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Obrigada por dividir comigo as perguntas e os aprendizados deste ano.
+
+Obrigada a quem esteve por aqui, fez perguntas e dividiu situações do dia a dia da empresa comigo.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O que você quer levar para 2027?
+  Chamada de apoio: Obrigada por dividir comigo as perguntas e os aprendizados deste ano.
+
+STORY_02.png
+  Tela: Obrigada a quem esteve por aqui, fez perguntas e dividiu situações do dia a dia da empresa comigo.
+  Chamada de apoio: Desejo saúde, bons encontros e um começo de ano tranquilo.
+
+STORY_03.png
+  Tela: Desejo saúde, bons encontros e um começo de ano tranquilo.
+  Chamada de apoio: Compartilhe com quem você quer por perto.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, STORY_01.png, STORY_02.png, STORY_03.png

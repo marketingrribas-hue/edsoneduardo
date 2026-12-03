@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 02/01/2027 · Carrossel + Stories
+Tema: ICMS
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+O produto é o mesmo. A rota é outra. Essa diferença merece uma conferência.
+
+Exemplo: você vende o mesmo produto para dois compradores. Um está no seu estado, o outro recebe em outra UF. Compare também quem contrata o transporte. Se é uma rota nova de venda, defina quem confere a primeira emissão e onde registrar a orientação.
+
+Guarde para a primeira nota da nova rota.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Seu time já vende para mais de um estado?
+  Chamada de apoio: O produto é o mesmo. A rota é outra. Essa diferença merece uma conferência.
+
+STORY_02.png
+  Tela: Compare a operação nova com a que serviu de modelo. Comece por origem, destino, cliente e finalidade da venda.
+  Chamada de apoio: Exemplo: você vende o mesmo produto para dois compradores. Um está no seu estado, o outro recebe em outra UF. Compare também quem contrata o transporte.
+
+STORY_03.png
+  Tela: Guarde para a primeira nota da nova rota.
+  Chamada de apoio: Guarde para a primeira nota da nova rota.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 87/1996 · ICMS: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- ICMS estadual: validar a UF e o regulamento vigente da operação.

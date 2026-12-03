@@ -1,0 +1,16 @@
+MAYRA SOUZA · ROTEIRO DO REEL · 22/12
+
+CAPA (REEL_CAPA.png)
+Margem em reais: quanto essa venda deixou?
+
+FALA PARA GRAVAR
+
+[1] Eu começo pelo preço de venda e tiro os custos e despesas variáveis atribuídos ao pedido.
+
+[2] Se o preço foi R$ 120 e os gastos variáveis foram R$ 90, a contribuição foi R$ 30 nesse exemplo. É o que fica para ajudar a pagar a estrutura e formar resultado.
+
+[3] Agora troque só uma condição. Com R$ 8 a mais de despesa variável e o mesmo preço, o valor que sobra cai de R$ 30 para R$ 22.
+
+[4] Faça isso com uma venda comum da sua empresa e peça ao fiscal para validar os tributos usados na planilha.
+
+Legenda do Reel: ver LEGENDA.txt nesta pasta.

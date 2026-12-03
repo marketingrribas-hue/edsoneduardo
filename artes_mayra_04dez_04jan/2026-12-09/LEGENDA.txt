@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 09/12/2026 · Stories
+Tema: Reforma Tributária
+
+============================================================
+ABERTURA DOS STORIES
+============================================================
+
+O sinal entrou no banco. Agora falta ligar o dinheiro ao combinado.
+
+Quando o cliente paga antes de receber, quem identifica o pedido a que o dinheiro pertence? Combine como o financeiro avisa ao faturamento se a entrega for remarcada.
+
+Anote quem revisa esse registro.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Uma pergunta para o financeiro
+  Chamada de apoio: O sinal entrou no banco. Agora falta ligar o dinheiro ao combinado.
+
+STORY_02.png
+  Tela: Quando o cliente paga antes de receber, quem identifica o pedido a que o dinheiro pertence? Se houver duas entregas, anote o que cabe a cada uma. Com os valores separados, fica mais fácil conferir o documento aplicável.
+  Chamada de apoio: Se houver duas entregas, anote o que cabe a cada uma. Com os valores separados, fica mais fácil conferir o documento aplicável.
+
+STORY_03.png
+  Tela: Combine como o financeiro avisa ao faturamento se a entrega for remarcada.
+  Chamada de apoio: Já recebeu sinal sem pedido vinculado?
+  Sticker: Caixinha de perguntas · "Já recebeu sinal sem pedido vinculado?" (área livre reservada na metade inferior da tela)
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: STORY_01.png, STORY_02.png, STORY_03.png
+Sticker: Caixinha de perguntas em STORY_03 · "Já recebeu sinal sem pedido vinculado?"
+
+Fontes para conferência:
+- Decreto 13.194/2026 · tratamento do pagamento antecipado e fornecimento em cinco dias: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

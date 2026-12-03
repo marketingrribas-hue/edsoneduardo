@@ -1,0 +1,40 @@
+MAYRA SOUZA · @mayrafc.souza · 16/12/2026 · Carrossel + Stories
+Tema: IBS e CBS
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+Uma simulação melhora quando a equipe sabe dizer de onde veio cada crédito previsto.
+
+Peça ao time que escolha uma compra real e localize o documento fiscal, o registro da entrada e os dados do fornecedor. Na estimativa de margem, identifique o que a equipe já confirmou e o que ainda depende de regra, documento ou sistema.
+
+Salve para revisar as premissas do preço.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O crédito que entrou na planilha já foi validado?
+  Chamada de apoio: Uma simulação melhora quando a equipe sabe dizer de onde veio cada crédito previsto.
+
+STORY_02.png
+  Tela: A LC 214 prevê condições para apropriação de créditos no regime regular. Olhar só o valor destacado no documento deixa perguntas abertas.
+  Chamada de apoio: Peça ao time que escolha uma compra real e localize o documento fiscal, o registro da entrada e os dados do fornecedor.
+
+STORY_03.png
+  Tela: Salve para revisar as premissas do preço.
+  Chamada de apoio: Salve para revisar as premissas do preço.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- LC 214/2025 · IBS, CBS e produtor rural: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

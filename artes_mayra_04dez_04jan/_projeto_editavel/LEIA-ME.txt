@@ -1,0 +1,15 @@
+PROJETO EDITÁVEL · MAYRA SOUZA · 04/12/2026 a 04/01/2027
+
+Cada peça tem um HTML com camadas separadas (fundo, categoria, contador, título, texto, conector,
+painel, área de sticker e marca), na pasta da data correspondente. Abra no navegador para ver;
+edite o texto direto no HTML. Os estilos ficam em _assets/mayra.css.
+
+_assets/
+  fonts.css + .woff2 ... DM Sans (400/600/700) e Playfair Display (600 e 600 itálico)
+  Mayra_Souza_horizontal_fundo_petroleo.png ... logo oficial (recorte da área útil)
+  Mayra_Souza_horizontal_fundo_marfim.png ..... derivada do PNG champagne oficial: monograma champagne
+                                                e nome em petróleo, como a versão "Horizontal" do manual
+  Mayra_Souza_horizontal_branco.png / _champagne.png ... versões transparentes, para uso sobre foto
+
+_gerador/ ... script que gera os HTML (gen.py) e os PNGs (render.js, Playwright).
+  python3 gen.py <pasta_saida> && node render.js manifest.json

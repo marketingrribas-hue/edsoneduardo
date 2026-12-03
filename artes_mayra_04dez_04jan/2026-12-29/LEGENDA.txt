@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 29/12/2026 · Reel + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+No primeiro teste de preço, mexa em uma coisa de cada vez.
+
+Depois monte um segundo cenário. Mude só o frete, por exemplo. Veja em reais o que acontece com a margem. Use a mesma venda para conversar com comercial, financeiro e fiscal.
+
+Salve para revisar a tabela de janeiro.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Qual despesa mexeu mais no seu preço?
+  Chamada de apoio: No primeiro teste de preço, mexa em uma coisa de cada vez.
+
+STORY_02.png
+  Tela: Pegue um produto que vende bem e anote o preço atual, o custo, o frete e as demais despesas variáveis.
+  Chamada de apoio: Por fim, marque quais tributos a equipe já confirmou e quais estão na planilha como hipótese. Essa diferença evita discutir preço em cima de uma premissa solta.
+
+STORY_03.png
+  Tela: Salve para revisar a tabela de janeiro.
+  Chamada de apoio: Salve para revisar a tabela de janeiro.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+- LC 214/2025 · IBS, CBS e produtor rural: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.

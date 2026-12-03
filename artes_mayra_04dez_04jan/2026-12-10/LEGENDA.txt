@@ -1,0 +1,40 @@
+MAYRA SOUZA · @mayrafc.souza · 10/12/2026 · Reel + Stories
+Tema: IBS e CBS
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+Uma coisa é o cadastro. Outra é entender como o produtor entra nas regras de IBS e CBS.
+
+Depois olho para a receita, a situação do produtor e a eventual opção pelo regime regular. A Lei Complementar 214 trata dessas condições. Traga o cadastro e o histórico de receita para a conversa. Assim a equipe consegue identificar o que cabe ao seu caso.
+
+Salve para discutir com a contabilidade.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Sua dúvida é sobre cadastro ou enquadramento?
+  Chamada de apoio: Uma coisa é o cadastro. Outra é entender como o produtor entra nas regras de IBS e CBS.
+
+STORY_02.png
+  Tela: Quando chega uma dúvida sobre CNPJ de produtor rural, eu começo separando cadastro e enquadramento tributário.
+  Chamada de apoio: Por exemplo: um comprador pode pedir um dado cadastral, enquanto a análise do produtor exige conferir a receita e o enquadramento. São duas conversas que precisam de documentos diferentes.
+
+STORY_03.png
+  Tela: Salve para discutir com a contabilidade.
+  Chamada de apoio: Salve para discutir com a contabilidade.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- LC 214/2025 · IBS, CBS e produtor rural: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.

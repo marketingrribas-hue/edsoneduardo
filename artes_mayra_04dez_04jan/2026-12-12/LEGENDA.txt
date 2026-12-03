@@ -1,0 +1,41 @@
+MAYRA SOUZA · @mayrafc.souza · 12/12/2026 · Carrossel + Stories
+Tema: Precificação
+
+============================================================
+LEGENDA DO FEED
+============================================================
+
+O faturamento mostra quanto você vendeu. Para decidir quanto cobrar, olhe quanto sobra.
+
+Exemplo ilustrativo: preço de R$ 200, custo de R$ 130 e despesas variáveis de R$ 30. Sobram R$ 40 de contribuição. Antes de decidir o preço, marque quais custos mudam por canal e quais tributos a contabilidade precisa validar.
+
+Compare duas vendas esta semana.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: Você calcula margem por canal?
+  Chamada de apoio: O faturamento mostra quanto você vendeu. Para decidir quanto cobrar, olhe quanto sobra.
+
+STORY_02.png
+  Tela: A margem por venda muda com o canal, o frete, o desconto e outras despesas ligadas à operação.
+  Chamada de apoio: Exemplo ilustrativo: preço de R$ 200, custo de R$ 130 e despesas variáveis de R$ 30. Sobram R$ 40 de contribuição.
+
+STORY_03.png
+  Tela: Compare duas vendas esta semana.
+  Chamada de apoio: Compare duas vendas esta semana.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, STORY_01.png, STORY_02.png, STORY_03.png
+
+Fontes para conferência:
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.

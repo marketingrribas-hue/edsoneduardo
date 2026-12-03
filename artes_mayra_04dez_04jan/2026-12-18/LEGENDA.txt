@@ -1,0 +1,42 @@
+MAYRA SOUZA · @mayrafc.souza · 18/12/2026 · Reel + Stories
+Tema: Venda futura
+
+============================================================
+LEGENDA DO REEL
+============================================================
+
+Venda futura começa com uma assinatura. Ela passa por várias mãos até virar entrega e pagamento.
+
+Se o contrato prevê um sinal agora e duas entregas depois, o financeiro precisa enxergar quanto foi recebido para cada etapa. Escolha um contrato que sua empresa já usa e marque as cláusulas que precisam de resposta antes da próxima assinatura.
+
+Envie para quem negocia vendas futuras.
+
+============================================================
+STORIES · TEXTO NA TELA E CHAMADA DE APOIO
+============================================================
+
+STORY_01.png
+  Tela: O seu contrato define quem arca com o frete?
+  Chamada de apoio: Venda futura começa com uma assinatura. Ela passa por várias mãos até virar entrega e pagamento.
+
+STORY_02.png
+  Tela: Antes de assinar uma venda com entrega futura, eu separo preço, frete, sinal e data de entrega. É daí que saem as perguntas para o fiscal.
+  Chamada de apoio: O faturamento confere os documentos e o comercial verifica como o contrato trata variação de custo e reajuste. Leve os pontos para validação antes de prometer a margem.
+
+STORY_03.png
+  Tela: Envie para quem negocia vendas futuras.
+  Chamada de apoio: Envie para quem negocia vendas futuras.
+
+============================================================
+BLOCO DE APOIO
+============================================================
+
+Peças desta pasta: REEL_CAPA.png, STORY_01.png, STORY_02.png, STORY_03.png, ROTEIRO_REEL.txt
+
+Fontes para conferência:
+- Decreto 13.194/2026 · tratamento do pagamento antecipado e fornecimento em cinco dias: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+- Sebrae · como definir preço de venda e margem de contribuição: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/MS/Anexos/2021/Como%20definir%20pre%C3%A7o%20de%20venda.pdf#page=24
+
+Validação antes de publicar:
+- Pauta técnica: a Mayra valida vigência, abrangência e exceções antes de publicar.
+- Precificação: os valores são exemplos ilustrativos e didáticos de margem de contribuição em reais.
