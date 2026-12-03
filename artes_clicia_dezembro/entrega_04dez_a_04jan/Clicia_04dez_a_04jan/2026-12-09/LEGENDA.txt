@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+09/12/2026 · Stories
+
+ABERTURA DA SEQUÊNCIA DE STORIES
+Quando alguém me apresenta um valor, a minha próxima pergunta é simples: onde vejo a linha que explica essa conta? Uma planilha com origem, data e filtro vale mais para a revisão do que um print solto.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Um valor sem origem dá trabalho para conferir.
+STORY_02: Se veio de planilha, anote o arquivo e os filtros.
+STORY_03: Qual documento sua equipe mais demora para achar?
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: caixinha de perguntas no espaço livre: "Qual arquivo costuma dar mais trabalho para encontrar?"

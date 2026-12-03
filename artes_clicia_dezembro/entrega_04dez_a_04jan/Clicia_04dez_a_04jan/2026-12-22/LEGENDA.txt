@@ -1,0 +1,12 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+22/12/2026 · Reel + Stories
+
+LEGENDA PRONTA (REEL)
+Você consegue abrir a planilha de novembro e lembrar por que uma linha foi retirada? Em fevereiro, alguém talvez precise refazer essa conta. Salve o relatório usado, a versão final e a explicação de cada ajuste que mudou o resultado.
+
+Envie para quem prepara a apuração.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: O arquivo final precisa explicar como chegou ali.
+STORY_02: Dê nome à versão e guarde o relatório de origem.
+STORY_03: Peça a alguém para conferir uma única linha sem ajuda.

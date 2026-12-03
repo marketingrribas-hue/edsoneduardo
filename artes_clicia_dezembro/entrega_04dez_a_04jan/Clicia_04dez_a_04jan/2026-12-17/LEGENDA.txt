@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+17/12/2026 · Stories
+
+ABERTURA DA SEQUÊNCIA DE STORIES
+Quando chega uma manchete tributária no grupo da empresa, eu procuro três coisas: o ato publicado, a data e quem está abrangido. Se a notícia ainda deixar dúvida, é isso que vale levar para a reunião.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Antes de repassar a manchete, olhe a data.
+STORY_02: Encontre o ato e veja sobre quem ele fala.
+STORY_03: Me manda uma notícia que merece ser explicada.
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: caixinha de perguntas no espaço livre: "Que notícia você gostaria que eu explicasse?"

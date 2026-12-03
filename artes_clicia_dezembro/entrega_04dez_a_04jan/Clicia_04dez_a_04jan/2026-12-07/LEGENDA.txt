@@ -1,0 +1,12 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+07/12/2026 · Carrossel + Stories
+
+LEGENDA PRONTA (FEED)
+Caiu um valor menor do que o pedido? No exemplo do marketplace, R$ 100 ficaram na plataforma e R$ 900 chegaram ao banco. Identificar a taxa explica o depósito. Para a parte fiscal, a equipe precisa conferir a operação e o critério aplicado.
+
+Salve como roteiro de conferência.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: O dinheiro que caiu e o valor do pedido têm papéis diferentes.
+STORY_02: Procure a discriminação da taxa no relatório de repasse.
+STORY_03: Anote a explicação da diferença ao lado do lançamento.

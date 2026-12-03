@@ -1,0 +1,12 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+29/12/2026 · Reel + Stories
+
+LEGENDA PRONTA (REEL)
+Para simular janeiro, use um preço que sua empresa realmente pratica. Troque uma condição por vez, como o frete ou o desconto. Assim o time consegue explicar quanto a margem mudou e qual premissa ainda falta confirmar.
+
+Salve para montar o primeiro cenário.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Qual condição você testaria primeiro?
+STORY_02: Troque só um item por vez para entender o efeito.
+STORY_03: Escreva a data e a origem da premissa.

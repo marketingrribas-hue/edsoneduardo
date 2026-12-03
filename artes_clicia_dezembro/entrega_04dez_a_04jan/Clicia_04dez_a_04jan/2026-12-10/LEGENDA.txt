@@ -1,0 +1,12 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+10/12/2026 · Reel + Stories
+
+LEGENDA PRONTA (REEL)
+A mesma venda pode aparecer em relatórios de meses diferentes. Um filtra a data do pedido e outro, a emissão da nota. Antes de pedir que alguém “acerte os números”, escolha uma venda e veja o que cada relatório está medindo.
+
+Salve para testar no fechamento.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Qual coluna de data seu relatório usa?
+STORY_02: Um pedido no fim do mês pode aparecer em outra janela de emissão.
+STORY_03: Peça a explicação de uma linha antes de comparar os totais.

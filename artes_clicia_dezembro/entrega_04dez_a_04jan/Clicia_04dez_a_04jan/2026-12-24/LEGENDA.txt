@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+24/12/2026 · Card de feed + Stories
+
+LEGENDA PRONTA (FEED)
+Que hoje dê tempo de sentar à mesa sem pressa, conversar e aproveitar a companhia de quem faz bem. Uma boa véspera de Natal para você e sua família.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Boa véspera para quem está chegando em casa agora.
+STORY_02: Que sobre tempo para as coisas simples de hoje.
+STORY_03: Qual tradição sempre aparece na sua véspera?
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: sticker de pergunta no espaço livre (resposta com uma palavra).

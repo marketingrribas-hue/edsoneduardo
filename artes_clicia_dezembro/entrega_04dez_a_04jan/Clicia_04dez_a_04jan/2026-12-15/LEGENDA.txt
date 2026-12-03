@@ -1,0 +1,14 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+15/12/2026 · Card de feed + Stories
+
+LEGENDA PRONTA (FEED)
+O cadastro costuma ser copiado para ganhar tempo. O problema aparece quando os dois produtos parecem iguais no sistema e têm características diferentes na prática. Pegue um item novo, olhe a ficha do fornecedor e confirme com o fiscal quais campos precisam mudar.
+
+Faça uma ficha curta para cada alteração: campo, valor anterior, valor novo, evidência usada e quem validou.
+
+Salve para a próxima reunião de produtos.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Cadastro copiado merece uma segunda olhada.
+STORY_02: Uma descrição parecida pode esconder uma diferença importante.
+STORY_03: Registre quem aprovou a mudança e o motivo.

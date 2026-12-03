@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+25/12/2026 · Card de feed + Stories
+
+LEGENDA PRONTA (FEED)
+Feliz Natal! Desejo um dia tranquilo para você e para as pessoas que fazem parte da sua vida. Que tenha conversa boa, descanso e tempo para estar perto.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Bom dia e feliz Natal!
+STORY_02: Hoje, que sobre tempo para aproveitar sem pressa.
+STORY_03: Se quiser, me conta uma lembrança boa de Natal.
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: sticker de pergunta no espaço livre (resposta com uma palavra).

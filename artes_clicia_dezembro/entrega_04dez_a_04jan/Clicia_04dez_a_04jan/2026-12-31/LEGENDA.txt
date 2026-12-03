@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+31/12/2026 · Card de feed + Stories
+
+LEGENDA PRONTA (FEED)
+Obrigada a quem passou por aqui, acompanhou as conversas e dividiu dúvidas comigo neste ano. Desejo saúde, bons encontros e dias tranquilos para você e sua família. Feliz 2027!
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Último dia do ano. Obrigada por estar aqui.
+STORY_02: Que 2027 comece com saúde e calma.
+STORY_03: O que você quer levar para o ano novo?
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: sticker de pergunta no espaço livre (resposta com uma palavra).

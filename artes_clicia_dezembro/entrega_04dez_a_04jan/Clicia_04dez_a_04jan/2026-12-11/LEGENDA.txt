@@ -1,0 +1,12 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+11/12/2026 · Carrossel + Stories
+
+LEGENDA PRONTA (FEED)
+Recebeu uma proposta com um número que chamou atenção? Peça que expliquem uma parte do cálculo com um exemplo. Descubra quais documentos serão usados, o que a equipe terá de validar e como serão tratadas as dúvidas. Vale guardar as respostas por escrito.
+
+Guarde as quatro perguntas para sua próxima reunião.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Qual parte da proposta você consegue conferir hoje?
+STORY_02: Peça uma amostra com documento, critério e cálculo.
+STORY_03: Leve as quatro perguntas do post para a reunião.

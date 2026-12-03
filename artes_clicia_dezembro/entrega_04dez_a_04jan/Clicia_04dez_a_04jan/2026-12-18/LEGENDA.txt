@@ -1,0 +1,18 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+18/12/2026 · Reel + Stories
+
+LEGENDA PRONTA (REEL)
+Quando me perguntam “qual é a data da Reforma para a minha nota?”, eu devolvo uma pergunta: qual documento a sua empresa emite? É assim que começamos a achar o prazo aplicável e a preparar um teste com o suporte.
+
+Salve para conversar com o suporte do sistema.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Você emite nota de mercadoria, serviço ou as duas?
+STORY_02: No cronograma, procure primeiro pelo modelo do documento.
+STORY_03: Abra a página oficial e confira a versão do cronograma.
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: sticker de link no espaço livre: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma (rótulo sugerido: Receita · cronograma)
+
+FONTE OFICIAL E VALIDAÇÃO (não publicar sem a conferência da Clícia)
+Consulte a fonte oficial (https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma). Confira a versão do cronograma e o modelo de documento aplicável.

@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+01/01/2027 · Stories
+
+ABERTURA DA SEQUÊNCIA DE STORIES
+Feliz ano novo! Hoje eu desejo que você tenha um começo tranquilo. Na volta, escolha uma pendência que dê para resolver de verdade e deixe a pergunta preparada para a equipe.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Feliz 2027! Como começou o seu dia?
+STORY_02: Na volta, escolha uma pendência com começo e fim.
+STORY_03: Por hoje, que tenha descanso e boa companhia.
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: caixinha de perguntas no espaço livre: "Qual desejo você tem para este ano?"

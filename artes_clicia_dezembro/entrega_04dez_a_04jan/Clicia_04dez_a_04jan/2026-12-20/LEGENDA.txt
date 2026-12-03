@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+20/12/2026 · Stories
+
+ABERTURA DA SEQUÊNCIA DE STORIES
+Se você pudesse levar só uma informação do mês para a contabilidade, qual seria? Pode ser um produto novo ou uma devolução que saiu do padrão. Melhor ainda se você conseguir mostrar um pedido que conte a história toda.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: O que mudou este mês e ficou sem registro?
+STORY_02: Escolha um pedido ou uma nota que ajude a explicar.
+STORY_03: Anote quando a mudança começou.
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: caixinha de perguntas no espaço livre: "Qual mudança ficou para conversar em janeiro?"

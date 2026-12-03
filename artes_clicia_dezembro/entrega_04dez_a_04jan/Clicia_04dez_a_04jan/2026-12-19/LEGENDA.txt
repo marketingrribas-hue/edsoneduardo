@@ -1,0 +1,14 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+19/12/2026 · Card de feed + Stories
+
+LEGENDA PRONTA (FEED)
+O cliente ganhou um desconto por volume. Quem confirmou que atingiu a meta? Quem levou a informação ao faturamento? Esse é o tipo de pergunta que vale fazer antes de fechar o próximo contrato parecido.
+
+Transforme uma cláusula em uma instrução simples: condição, quem confirma que ela aconteceu e qual documento precisa ser revisado.
+
+Compartilhe com o comercial.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: O comercial sabe a condição. E o faturamento?
+STORY_02: Use uma cláusula real para conferir quem registra o quê.
+STORY_03: Coloque o combinado por escrito e compartilhe com a equipe.

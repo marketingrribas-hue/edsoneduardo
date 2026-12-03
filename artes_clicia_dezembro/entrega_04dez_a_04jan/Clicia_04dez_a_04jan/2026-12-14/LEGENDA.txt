@@ -1,0 +1,15 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+14/12/2026 · Carrossel + Stories
+
+LEGENDA PRONTA (FEED)
+Dois comprovantes parecidos merecem uma conferência passo a passo. Compare o código de receita, o período e o que cada pagamento quitou. Com a origem confirmada, pergunte à equipe qual procedimento cabe ao caso e como ficará guardado o recibo.
+
+Envie para o financeiro e a contabilidade.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Dois pagamentos parecidos podem quitar coisas diferentes.
+STORY_02: Confira o período e a obrigação antes de chamar de duplicidade.
+STORY_03: Combine quem valida os documentos e guarda o recibo.
+
+FONTE OFICIAL E VALIDAÇÃO (não publicar sem a conferência da Clícia)
+Receita Federal · DARF pago indevidamente ou a maior (https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/creditos/pagamento/darf/como-solicitar-ou-compensar-o-credito). Valide o procedimento conforme o crédito.

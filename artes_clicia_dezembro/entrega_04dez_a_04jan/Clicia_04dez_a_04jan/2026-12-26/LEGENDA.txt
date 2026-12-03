@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+26/12/2026 · Stories
+
+ABERTURA DA SEQUÊNCIA DE STORIES
+Uma lista de pendências tem que dizer alguma coisa para quem volta do recesso. Escreva o que falta, quem tem a informação e onde estava o último documento. Dá para fazer isso com uma pendência por vez.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Qual assunto merece ser retomado primeiro?
+STORY_02: Dê à pendência um nome que qualquer colega entenda.
+STORY_03: Deixe anotado onde está o último documento.
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: caixinha de perguntas no espaço livre: "O que você quer resolver primeiro em janeiro?"

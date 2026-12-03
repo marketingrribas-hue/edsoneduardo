@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+13/12/2026 · Stories
+
+ABERTURA DA SEQUÊNCIA DE STORIES
+Dois produtos vendidos por R$ 100 podem deixar margens bem diferentes. Em um, a loja paga frete. No outro, a venda acontece no balcão. Antes da reunião, escolha dois produtos do mesmo preço e veja quais custos entram em cada conta.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Mesmo preço. Custos diferentes. O que sobra em cada venda?
+STORY_02: Inclua taxa de canal e frete quando fizerem parte da operação.
+STORY_03: Qual produto tem a margem mais difícil de explicar?
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: caixinha de perguntas no espaço livre: "Seu time acompanha margem por produto?"

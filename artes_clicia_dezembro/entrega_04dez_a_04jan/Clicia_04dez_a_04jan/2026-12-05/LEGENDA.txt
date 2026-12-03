@@ -1,0 +1,13 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+05/12/2026 · Stories
+
+ABERTURA DA SEQUÊNCIA DE STORIES
+Apuração, em português claro: é a conta que ajuda a chegar ao que a empresa deve pagar. Hoje eu trouxe uma pergunta para fazer ao contador: qual relatório serviu de ponto de partida para esse valor?
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: A guia é o fim da conta. Vamos voltar um passo.
+STORY_02: Pedido, nota e recebimento podem aparecer em dias diferentes.
+STORY_03: Peça o nome do relatório e a data em que foi extraído.
+
+RECURSO NATIVO DO INSTAGRAM (aplicar na publicação)
+STORY_03: caixinha de perguntas no espaço livre abaixo do texto: "Você sabe qual relatório alimenta a sua guia?"

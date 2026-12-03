@@ -1,0 +1,12 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+02/01/2027 · Carrossel + Stories
+
+LEGENDA PRONTA (FEED)
+Um desconto acertado no pedido e um abatimento negociado depois da venda podem aparecer em registros diferentes. Leve ao fiscal o contrato, a nota e o comprovante. Com os documentos na mesa, fica mais fácil decidir o que o time precisa fazer na próxima vez.
+
+Envie para quem fecha e fatura pedidos.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Quando o desconto foi combinado?
+STORY_02: Confira se o pedido e o financeiro têm a mesma data de referência.
+STORY_03: Leve ao fiscal um caso com os documentos completos.

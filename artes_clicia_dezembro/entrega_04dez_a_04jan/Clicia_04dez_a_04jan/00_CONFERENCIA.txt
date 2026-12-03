@@ -1,0 +1,61 @@
+CLÍCIA NASCIMENTO · CONFERÊNCIA DA PRODUÇÃO · 04/12/2026 a 04/01/2027
+
+Projeto editável (Figma): https://www.figma.com/design/xgry7c2ohTZfDp0YXLjNpC — página "Produção 04/12 a 04/01" (uma prancha por data; camadas nomeadas como os arquivos).
+
+RESUMO
+- 32 pastas por data, cada uma com LEGENDA.txt.
+- 12 carrosséis × 7 lâminas = 84 PNGs de feed (1080 × 1350).
+- 6 cards de feed (1080 × 1350).
+- 5 capas de Reel (1080 × 1920) + 5 ROTEIRO_REEL.txt.
+- 96 telas de Stories (1080 × 1920).
+- Total: 191 PNGs.
+
+CONFERÊNCIAS FEITAS
+- Datas e peças conferidas contra o roteiro (32/32).
+- Tamanhos conferidos arquivo a arquivo.
+- Logo original centralizada no rodapé de todas as peças (feed: centro em y=1190; Stories/Reels: centro em y=1500, acima da faixa de 330 px).
+- Stories: nada de texto nos 250 px do topo nem nos 330 px da base.
+- Acentos e textos copiados do roteiro; quebras feitas por sentido (frase forte + texto de apoio), sem cortes.
+- Revisão visual de todas as peças em folhas de contato.
+
+PEÇAS POR DATA
+2026-12-04: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-05: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-06: FEED_01.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-07: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-08: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-09: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-10: LEGENDA.txt, REEL_CAPA.png, ROTEIRO_REEL.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-11: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-12: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-13: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-14: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-15: FEED_01.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-16: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-17: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-18: LEGENDA.txt, REEL_CAPA.png, ROTEIRO_REEL.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-19: FEED_01.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-20: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-21: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-22: LEGENDA.txt, REEL_CAPA.png, ROTEIRO_REEL.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-23: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-24: FEED_01.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-25: FEED_01.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-26: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-27: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-28: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-29: LEGENDA.txt, REEL_CAPA.png, ROTEIRO_REEL.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-30: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2026-12-31: FEED_01.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2027-01-01: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2027-01-02: FEED_01.png, FEED_02.png, FEED_03.png, FEED_04.png, FEED_05.png, FEED_06.png, FEED_07.png, LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2027-01-03: LEGENDA.txt, STORY_01.png, STORY_02.png, STORY_03.png
+2027-01-04: LEGENDA.txt, REEL_CAPA.png, ROTEIRO_REEL.txt, STORY_01.png, STORY_02.png, STORY_03.png
+
+PENDÊNCIAS REAIS
+1. Validação técnica da Clícia antes de publicar: 04/12 (Receita · pagamento indevido), 08/12 (STF · Tema 843), 12/12 (TCU/Senado · CBS 11,3% — conferir se já há resolução do Senado), 14/12 (Receita · PER/DCOMP), 18/12 (Receita · cronograma). Fontes estão no LEGENDA.txt de cada data.
+2. Fotos: nenhuma foto autorizada da Clícia foi enviada. Capas de Reel e cards estão na versão tipográfica aprovada (marinho + círculos). Se enviar retratos autorizados, as capas podem ganhar versão com foto.
+3. Reels (10/12, 18/12, 22/12, 29/12, 04/01): gravação a cargo da Clícia, conforme ROTEIRO_REEL.txt.
+4. Recursos nativos do Instagram a aplicar na publicação (espaço livre já reservado na tela): links em 08/12, 12/12 e 18/12; caixinhas em 05, 09, 13, 17, 20, 26, 30/12, 01/01 e 03/01; sticker de pergunta em 24, 25 e 31/12. Detalhe em cada LEGENDA.txt.
+5. Etiquetas "Exemplo", "Exemplo ilustrativo" e "Exemplo hipotético" saíram do próprio texto da lâmina (07, 08, 23/12 e 02/01).
+6. Capa de 12/12: o título foi diagramado como "CBS DE / 11,3% / O que esse número quer dizer?" (o ponto final de "11,3%." foi omitido na composição).

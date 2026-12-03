@@ -1,0 +1,12 @@
+CLÍCIA NASCIMENTO · @cliciatributarista
+28/12/2026 · Carrossel + Stories
+
+LEGENDA PRONTA (FEED)
+Para a primeira reunião fiscal do ano, eu levaria um pedido que se repete e outro que deu trabalho. Esse contraste ajuda a enxergar o que já flui bem e o que depende de uma decisão do comercial, do fiscal ou do fornecedor do sistema.
+
+Salve a pauta e adapte para a sua equipe.
+
+CHAMADAS DOS STORIES (texto curto opcional por tela)
+STORY_01: Um caso comum. Um caso que deu trabalho.
+STORY_02: Leve os dois para a mesma reunião.
+STORY_03: Registre quem faz o próximo teste e quando.
