@@ -6,8 +6,8 @@ edite o texto direto no HTML. Estilos em _assets/mayra.css.
 
 _assets/
   fonts.css + .woff2 ........ DM Sans e Playfair Display
-  bg_seda_*.png ............. fundo petróleo com efeito de seda ondulada, vinheta e granulação (capas, painéis)
-  bg_petroleo_*.png ......... petróleo com luz suave, vinheta e granulação (miolo, CTA)
+  bg_seda_*.png ............. fundo petróleo com efeito de seda ondulada, vinheta (capas, painéis)
+  bg_petroleo_*.png ......... petróleo com luz suave e vinheta (miolo, CTA)
   bg_marfim_*.png ........... papel marfim com monograma em marca d'água
   Mayra_Souza_horizontal_reversa_transparente.png ... monograma champagne + nome marfim, sem fundo
                                 (derivada do PNG champagne oficial, para fundos com textura)

@@ -4,6 +4,7 @@ import numpy as np, os, sys
 from PIL import Image, ImageFilter
 
 OUT = sys.argv[1]
+GR = float(os.environ.get("GRAIN", "0"))
 LOGO = sys.argv[2]  # png champagne transparente (original 3600x1040)
 os.makedirs(OUT, exist_ok=True)
 rng = np.random.default_rng(7)
@@ -48,7 +49,7 @@ def silk(w, h, seed):
     hi = np.array([0x2C, 0x6A, 0x77], float)
     col = base + (hi - PET)[None, None, :] * sheen[..., None] * 1.0
     col *= (1 - vignette(h, w, .42))[..., None]
-    col += grain(h, w, 4.0)
+    col += grain(h, w, GR)
     return col
 
 
@@ -57,7 +58,7 @@ def smooth_pet(w, h):
     light = np.exp(-(((x - w * .5) / (w * .8)) ** 2 + ((y - h * .28) / (h * .6)) ** 2))
     col = PET[None, None, :] * (0.86 + 0.24 * light[..., None])
     col *= (1 - vignette(h, w, .30))[..., None]
-    col += grain(h, w, 4.0)
+    col += grain(h, w, GR)
     return col
 
 
@@ -75,7 +76,7 @@ def paper(w, h, mono, seed):
     al = np.asarray(layer, float)[..., None] / 255 * 0.085
     cha = np.array([0xC5, 0xAB, 0x78], float)
     col = col * (1 - al) + cha * al
-    col += grain(h, w, 3.2)
+    col += grain(h, w, GR)
     return col
 
 
