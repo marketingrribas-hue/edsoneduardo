@@ -268,7 +268,7 @@ def car_mid(d, t, i, n, bg, layout):
         return 'pet', inner, 'bg_petroleo_feed.png'
     if layout == 'example':  # marfim com faixa
         c = spaced('Exemplo ilustrativo' if is_ex else CAT[date], sm=True)
-        c += (f'<h2 data-layer="titulo">{esc(title)}</h2>' if title else '') + body_blocks(rest, date, 'band' if is_ex else 'b') + ARROW
+        c += (f'<h2 data-layer="titulo">{esc(title)}</h2>' if title else '') + body_blocks(rest, date) + ARROW
         inner += content(c, 'feed')
         return 'mar', inner, 'bg_marfim_feed_a.png'
     if layout == 'conn':  # marfim, bloco escuro ligado a caixa (IMG_5113)
@@ -292,7 +292,7 @@ def car_mid(d, t, i, n, bg, layout):
 
 def car_cta(d, t, n):
     inner = topbar_n(f'{n:02d}/{n:02d}')
-    c = (f'<h2 class="ed" data-layer="cta">{first_word_italic(t)}</h2><div class="vline" data-layer="filete"></div>'
+    c = (f'<h2 class="cta" data-layer="cta">{esc(t)}</h2><div class="vline" data-layer="filete"></div>'
          f'<div class="handle" data-layer="perfil">{HANDLE}</div>')
     inner += content(c, 'feed', cls='center')
     return 'pet', inner, 'bg_petroleo_feed.png'
@@ -319,7 +319,7 @@ def story_q(d, t):
     date = d['date']
     inner = topbar('Especialista em ICMS', top=250)
     if date in HOLIDAY:
-        c = f'<h1 class="ed st" data-layer="pergunta">{first_word_italic(t)}</h1>' + spaced(CAT[date])
+        c = f'<h1 class="ed st" data-layer="pergunta">{esc(t)}</h1>' + spaced(CAT[date])
     else:
         c = f'<h1 class="cover" data-layer="pergunta">{esc(t)}</h1>' + spaced(CAT[date])
     inner += content(c, 'story', cls='center')
@@ -340,12 +340,12 @@ def story_cta(d, t, sticker):
     date = d['date']
     inner = topbar('Especialista em ICMS', top=250)
     if sticker:
-        c = f'<h2 class="ed" data-layer="texto">{first_word_italic(t)}</h2><div class="vline" data-layer="filete"></div>'
+        c = f'<h2 class="cta" data-layer="texto">{esc(t)}</h2><div class="vline" data-layer="filete"></div>'
         ytop = 960 if sticker[0] == 'caixinha' else 1040
         inner += content(c, 'story', just='flex-start', top=380, bottom=1920 - ytop + 30, cls='center')
         inner += f'<div class="sticker-area" data-layer="area-sticker ({sticker[0]})" style="top:{ytop}px"></div>'
     else:
-        c = (f'<h2 class="ed" data-layer="cta">{first_word_italic(t)}</h2><div class="vline" data-layer="filete"></div>'
+        c = (f'<h2 class="cta" data-layer="cta">{esc(t)}</h2><div class="vline" data-layer="filete"></div>'
              f'<div class="handle" data-layer="perfil">{HANDLE}</div>')
         inner += content(c, 'story', cls='center')
     return 'pet', inner, 'bg_petroleo_story.png'
